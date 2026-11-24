@@ -6,7 +6,7 @@
   - **Evidence:** At least 43000 short-term lets one in every 85 London homes [( Boroughs share short-term let concerns 2024 )](https://www.londoncouncils.gov.uk/news-and-press-releases/2024/boroughs-share-short-term-let-concerns)
 
 - **2) Regulatory risk**
-  - **Measure:** Share with estimated occupancy above 90 nights
+  - **Measure:** Share with estimated occupancy with estimated_occupancy_l365d > 90
   - **Evidence:** At least 11% of short-term lets exceed 90 days and enforcement is near-impossible [( Boroughs share short-term let concerns 2024 )](https://www.londoncouncils.gov.uk/news-and-press-releases/2024/boroughs-share-short-term-let-concerns); boroughs lack the platform data needed to enforce   
     [( Ferreri & Sanyal 2018 )](https://journals.sagepub.com/doi/10.1177/0042098017751982)
 
@@ -20,7 +20,7 @@
 
 The problems Airbnb is causing in London 
 
-(Building on Finn’s research 1-2)
+(Building on Finn’s research)
 
 - Reduced long-term housing supply: at least 43,000 short-term lets one in every 85 London homes while private rental listings fell 41% after the pandemic (London Councils, 2024) [( Boroughs share short-term let concerns 2024 )](https://www.londoncouncils.gov.uk/news-and-press-releases/2024/boroughs-share-short-term-let-concerns)
 
@@ -34,7 +34,7 @@ The problems Airbnb is causing in London
 
 ## 2. Legal basis: the Deregulation Act
 
-Since January 2017, entire-home listings in London have been capped at 90 nights per calendar year the "90-day Airbnb rule" ([Houst, 2022](https://www.sciencedirect.com/science/article/pii/S0261517725000743?via%3Dihub)). Airbnb automatically closes a listing once the limit is reached; letting beyond 90 nights still requires planning permission.
+Since January 2015, entire-home listings in London have been capped at 90 nights per calendar year the "90-day Airbnb rule" ([Houst, 2022](https://www.sciencedirect.com/science/article/pii/S0261517725000743?via%3Dihub)). Airbnb automatically closes a listing once the limit is reached; letting beyond 90 nights still requires planning permission.
 
 &lt;References&gt;  
 [Westminster City Council — The law: short-term lets](https://www.westminster.gov.uk/planning-building-control-and-environmental-regulations/planning-enforcement/short-term-lets/law)  
@@ -54,9 +54,9 @@ days open for booking in the next 365 days (not booked days).
 
 &lt;Test analysis- only used the Listing data&gt;
 
-1) Selected the Rome type (Entire home/apt)
+1) Filtered for room_type = Entire home/apt
 
-2) Flagged listings estimated above 90 nights (count and share)
+2) Identified listings with estimated_occupancy_l365d > 90
 
 3) Compared boroughs
 
@@ -70,7 +70,8 @@ Finding 1. How many listings are estimated above 90 nights?
 - **Of which estimated occupancy above 90 nights:** 12,709
 - **Share of entire-home listings:** 20.8%
 
-An estimated 20.8% of entire-home listings exceed 90 nights grounds for checking whether the rule is working, but not proof that these 12,709 listings breached it.
+Approximately 20.8% of entire-home listings have an estimated occupancy exceeding 90 nights over the past 365 days. 
+This indicates potential regulatory risks, rather than confirmed violations of the 90-day rule.
 
 Finding 2. Which boroughs have the most listings estimated above 90 nights?
 
@@ -97,3 +98,8 @@ Findings 1–3 all come from Listings; the other two files are worth extending o
 - Future bookings: available days are not booked days.
 
 - Housing-market impact: many listings do not prove rents rose because of them.
+
+- Time-period mismatch: The 90-day rule applies to a calendar year (1 January to 31 December),
+whereas estimated_occupancy_l365d measures estimated occupancy over a rolling 365-day period.
+
+- Planning permission: Listings exceeding 90 nights may have obtained planning permission, which cannot be verified using our dataset.
