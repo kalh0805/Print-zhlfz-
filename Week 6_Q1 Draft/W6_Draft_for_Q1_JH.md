@@ -1,16 +1,20 @@
 ## How can we define "out of control"?
 
-- **Criterion: Scale**
+
+- **1) Scale**
   - **Measure:** Entire-home share / Total listings
   - **Evidence:** At least 43000 short-term lets one in every 85 London homes [( Boroughs share short-term let concerns 2024 )](https://www.londoncouncils.gov.uk/news-and-press-releases/2024/boroughs-share-short-term-let-concerns)
-- **Criterion: Regulatory risk**
+
+- **2) Regulatory risk**
   - **Measure:** Share with estimated occupancy above 90 nights
   - **Evidence:** At least 11% of short-term lets exceed 90 days and enforcement is near-impossible [( Boroughs share short-term let concerns 2024 )](https://www.londoncouncils.gov.uk/news-and-press-releases/2024/boroughs-share-short-term-let-concerns); boroughs lack the platform data needed to enforce   
     [( Ferreri & Sanyal 2018 )](https://journals.sagepub.com/doi/10.1177/0042098017751982)
-- **Criterion: Commercialisation**
+
+- **3) Commercialisation**
   - **Measure:** Listings per host (links to Q2)
   - **Evidence:** Airbnb is shifting from consumer-to-consumer to business-to-consumer transactions [( Demi̇r & Emeklí 2021 )](https://www.tandfonline.com/doi/full/10.1080/13032917.2021.1890626)
-- **Criterion: Spatial concentration**
+
+- **4) Spatial concentration**
   - **Measure:** Counts and shares by borough
   - **Evidence:** Entire-home listings command a spatial price premium in four cities including London (Sardo, 2025) [( Sardo 2025 )](https://www.degruyterbrill.com/document/doi/10.1515/ercl-2025-2009/html)
 
@@ -20,13 +24,13 @@ The problems Airbnb is causing in London
 
 - Reduced long-term housing supply: at least 43,000 short-term lets one in every 85 London homes while private rental listings fell 41% after the pandemic (London Councils, 2024) [( Boroughs share short-term let concerns 2024 )](https://www.londoncouncils.gov.uk/news-and-press-releases/2024/boroughs-share-short-term-let-concerns)
 
-Rising rents hit London tenants hard: Kim & Yeon (2025, Tourism Management) treat the 2017 introduction of the 90-day rule as a quasi-natural experiment and find that short-term rental expansion raises both prices and rents, more strongly in high-Airbnb areas [( Kim & Yeon 2025 )](https://doi.org/10.1016/j.tourman.2025.105204).
+- Rising rents hit London tenants hard: Kim & Yeon (2025, Tourism Management) treat the 2017 introduction of the 90-day rule as a quasi-natural experiment and find that short-term rental expansion raises both prices and rents, more strongly in high-Airbnb areas [( Kim & Yeon 2025 )](https://doi.org/10.1016/j.tourman.2025.105204).
 
-(Additional Research 3-4)
+(Additional Research)
 
-Commercialisation: London is Europe's largest Airbnb market, multi-unit hosts are increasingly visible [( Demi̇r & Emeklí 2021 )](https://www.tandfonline.com/doi/full/10.1080/13032917.2021.1890626), and professional hosts' listings cluster in city centres near attractions and hotels [( Gyódi 2023 )](https://www.tandfonline.com/doi/full/10.1080/13683500.2023.2239428).
+- Commercialisation: London is Europe's largest Airbnb market, multi-unit hosts are increasingly visible [( Demi̇r & Emeklí 2021 )](https://www.tandfonline.com/doi/full/10.1080/13032917.2021.1890626), and professional hosts' listings cluster in city centres near attractions and hotels [( Gyódi 2023 )](https://www.tandfonline.com/doi/full/10.1080/13683500.2023.2239428).
 
-Evasion of the 90-day rule: over half of London's short-term lets in 2024 exceeded 90 days [( London housing: Unlawful renting of short-term lets on the rise 2025 )](https://www.bbc.com/news/articles/c8rg61xe542o) more than 1,000 duplicate-listing evasion cases were identified [( Landlords exposed flouting London’s Airbnb rules 2025 )](https://www.bbc.com/news/articles/cvg96rz9061o)
+- Evasion of the 90-day rule: over half of London's short-term lets in 2024 exceeded 90 days [( London housing: Unlawful renting of short-term lets on the rise 2025 )](https://www.bbc.com/news/articles/c8rg61xe542o) more than 1,000 duplicate-listing evasion cases were identified [( Landlords exposed flouting London’s Airbnb rules 2025 )](https://www.bbc.com/news/articles/cvg96rz9061o)
 
 ## 2. Legal basis: the Deregulation Act
 
@@ -50,13 +54,13 @@ days open for booking in the next 365 days (not booked days).
 
 &lt;Test analysis- only used the Listing data&gt;
 
-Selected the Rome type (Entire home/apt).
+1) Selected the Rome type (Entire home/apt)
 
-Flagged listings estimated above 90 nights (count and share).
+2) Flagged listings estimated above 90 nights (count and share)
 
-Compared boroughs.
+3) Compared boroughs
 
-Compared future availability by past-occupancy group.
+4) Compared future availability by past-occupancy group
 
 Finding 1. How many listings are estimated above 90 nights?
 
