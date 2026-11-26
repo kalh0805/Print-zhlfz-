@@ -8,6 +8,8 @@ we can all make changes if there are something you wanna add
 4.	Does it have side impact on tourism?
 5.	How does the local think of Airbnb?
 
+[ Government news about council housing related to Airbnb ](https://www.gov.uk/government/news/social-housing-fraud-to-be-tackled-under-industry-first-government-partnership-with-airbnb)
+
 (Those are my really rough throught)
 
  IF the mayor **not accepted** the oppositions proposal 
