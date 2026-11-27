@@ -10,6 +10,8 @@ we can all make changes if there are something you wanna add
 
 [ Government news about council housing related to Airbnb ](https://www.gov.uk/government/news/social-housing-fraud-to-be-tackled-under-industry-first-government-partnership-with-airbnb)
 
+[ Government document for short letting ](https://researchbriefings.files.parliament.uk/documents/CBP-8395/CBP-8395.pdf)
+Section 3 and 4 could be useful.
 (Those are my really rough throught)
 
  IF the mayor **not accepted** the oppositions proposal 
