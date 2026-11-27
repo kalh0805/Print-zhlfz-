@@ -1,6 +1,7 @@
 ##Professional Landlord
 
 readings
+[This has a define of have more than 3 property is a professional landlord ](https://www.london.gov.uk/sites/default/files/housing_research_note_4-_short-term_and_holiday_letting_in_london.pdf)
 
 [ professional landlord and data/ mapping for london ](https://link.springer.com/article/10.1007/s11609-024-00542-3#Sec2)
 
