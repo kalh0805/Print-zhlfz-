@@ -1,0 +1,34 @@
+ONS Code,Region,Authority,premium_applied,homes_at_100pct_premium,homes_charged_premium,premium_exceptions
+E09000002,L,Barking and Dagenham,Yes,110,110,0
+E09000003,L,Barnet,Yes,829,829,0
+E09000004,L,Bexley,Yes,41,41,0
+E09000005,L,Brent,Yes,162,162,10
+E09000006,L,Bromley,Yes,190,190,22
+E09000007,L,Camden,Yes,4556,4556,0
+E09000001,L,City of London,Yes,1825,1825,61
+E09000008,L,Croydon,Yes,95,95,121
+E09000009,L,Ealing,Yes,705,705,184
+E09000010,L,Enfield,Yes,608,608,94
+E09000011,L,Greenwich,Yes,603,603,0
+E09000012,L,Hackney,Yes,355,355,915
+E09000013,L,Hammersmith and Fulham,Yes,2796,2796,0
+E09000014,L,Haringey,Yes,371,371,1131
+E09000015,L,Harrow,Yes,223,223,27
+E09000016,L,Havering,Yes,115,115,0
+E09000017,L,Hillingdon,Yes,253,253,54
+E09000018,L,Hounslow,Yes,145,145,1
+E09000019,L,Islington,Yes,257,257,0
+E09000020,L,Kensington and Chelsea,Yes,8311,8311,0
+E09000021,L,Kingston upon Thames,Yes,493,493,317
+E09000022,L,Lambeth,Yes,1630,1630,0
+E09000023,L,Lewisham,Yes,380,380,0
+E09000024,L,Merton,Yes,828,828,0
+E09000025,L,Newham,Yes,18,18,0
+E09000026,L,Redbridge,Yes,542,542,19
+E09000027,L,Richmond upon Thames,Yes,419,419,208
+E09000028,L,Southwark,Yes,566,566,13
+E09000029,L,Sutton,Yes,64,64,4
+E09000030,L,Tower Hamlets,Yes,1908,1908,3547
+E09000031,L,Waltham Forest,Yes,184,184,60
+E09000032,L,Wandsworth,Yes,1641,1641,1140
+E09000033,L,Westminster,Yes,12359,12359,0
