@@ -52,7 +52,8 @@ The original draft's 1,908 near-threshold listings are not reproduced here becau
 
 ## 4. What this means for the Mayor
 
-The Council Tax proposal may miss some commercially rated accommodation, but the scale of this gap is unknown. The Mayor should distinguish tax classification from planning compliance and pursue better property-level evidence before claiming revenue gains or losses. The Q5 policy discussion should consider coordination between tax and planning enforcement rather than treating tax reclassification as a lawful route around short-let restrictions.
+The Council Tax proposal may miss some commercially rated accommodation, but the scale of this gap is unknown. The Mayor should distinguish tax classification from planning compliance and pursue better property-level evidence before claiming revenue gains or losses. 
+The Q5 policy discussion should consider coordination between tax and planning enforcement rather than treating tax reclassification as a lawful route around short-let restrictions.
 
 **TODO (next stage):** obtain actual business rates evidence where available; clarify Finn’s near-threshold definition; compare existing borough-level second-home premiums and Band D charges.
 
