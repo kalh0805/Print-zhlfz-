@@ -17,6 +17,22 @@ This folder contains data used for the London Airbnb spatial analysis.
    - Source: https://data.london.gov.uk/
    - File: net-additional-dwellings-total-stock-borough.xlsx
 
+## Required datasets for Q3
+
+Place the following original files in the notebook's working directory:
+
+| File | Purpose |
+|---|---|
+| `20260917-London-listings.csv` | Identify entire-home listings, host portfolio sizes, boroughs and estimated occupancy. |
+| `Tables_1-9_2026-27.ods` | Obtain borough-level annual Band D Council Tax charges from worksheet `Table_9`. |
+| `2026_Local_Authority_Drop_Down.xlsx` | Obtain existing second-home premium information from worksheet `Second Homes Data`. |
+
+Sources and processing details are documented in the Q3 data sources
+section below.
+
+The notebook generates the processed CSV files and figures;
+these outputs are not required as inputs.
+
 ## Notes
 Large raw data files are stored locally and are not committed to GitHub.
 
@@ -59,3 +75,100 @@ Airbnb listing records do not necessarily represent distinct dwellings removed f
 - `Q1_entire_home_per_1000_dwellings.png`
 
 Large raw input files are retained locally.
+
+## Q3: Policy coverage and illustrative Council Tax charges
+
+### Airbnb data
+
+Q3 uses `20260917-London-listings.csv`, the London detailed listings
+snapshot dated 17 September 2026 from Inside Airbnb.
+
+Source: https://insideairbnb.com/get-the-data/
+
+Fields used:
+- `id`
+- `host_id`
+- `room_type`
+- `neighbourhood_cleansed`
+- `estimated_occupancy_l365d`
+
+The analysis selects entire-home listings. Portfolio size refers to
+the number of London entire-home listing records associated with
+each host account.
+
+### Council Tax data
+
+**1. Council Tax levels, 2026–2027**
+
+Publisher: Ministry of Housing, Communities and Local Government (MHCLG).
+
+Source:
+https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027
+
+Original file: `Tables_1-9_2026-27.ods`
+Worksheet: `Table_9`
+
+We select Region = L and retain the area code, authority name and
+annual Band D charge for London's 32 boroughs and the City of London.
+
+Processed file: `Q3_band_d_council_tax_2026_27.csv`
+
+**2. Council Taxbase, 2026**
+
+Publisher: MHCLG.
+
+Source:
+https://www.gov.uk/government/statistics/council-taxbase-2026-in-england
+
+Original file: `2026_Local_Authority_Drop_Down.xlsx`
+Worksheet: `Second Homes Data`
+Tables used: 6.06, 6.08, 6.10 and 6.11.
+
+We select London's 33 areas and retain information on premium
+implementation, dwellings charged a 100% premium, total dwellings
+charged a premium, and premium exceptions. The observations relate
+to October 2026.
+
+Processed file: `Q3_second_home_premium_2026.csv`
+
+These two CSV files are London subsets extracted in our notebook,
+rather than original government publications.
+
+### Main analytical outputs
+
+- `Q3_policy_coverage_by_size.csv`: coverage by host portfolio size.
+- `Q3_policy_coverage_by_borough.csv`: borough-level coverage and
+  illustrative additional charges.
+- `Q3_illustrative_cost_by_portfolio_50pct.csv`: illustrative annual
+  charges by portfolio size under a 50% additional-charge assumption.
+- `Q3_occupancy_threshold_sensitivity.csv`: coverage using estimated
+  occupancy thresholds of more than 60, 90 and 120 nights.
+
+Processed CSV files are stored in `data/processed/`.
+Charts are stored in `figures/`.
+
+### Reproducing the analysis
+
+The notebook currently reads input files relative to its working
+directory. Place the three original files listed above in that
+directory and run the notebook from the first cell.
+
+Reading the ODS file requires `odfpy`; reading the XLSX file requires
+`openpyxl`, in addition to the libraries imported in the notebook.
+
+Export commands currently write results to the working directory.
+The exported CSV files and charts are then uploaded to
+`data/processed/` and `figures/`, respectively.
+
+### Interpretation
+
+Coverage counts refer to Airbnb listing records and host accounts,
+not verified unique properties or property owners.
+
+The financial scenarios assume one separately taxable Band D
+dwelling per listing and a full year of charges additional to
+existing liabilities. They do not establish actual tax liability,
+financial hardship or expected tax revenue.
+
+The second-home premium data provide policy context. They cannot
+identify which Airbnb listings already pay a premium.
