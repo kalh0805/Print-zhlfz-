@@ -1,4 +1,4 @@
-# Q4. Business rates: additional anaylsis based on Finn's brief_Jihye Hong
+# Q4. Business rates: additional anaylsis based on Finn's brief_Jihye
 
 **Data:** Inside Airbnb, London listings
 **Scope:** Supplement to Finn’s section 3b (Public finances), using the Q2 strict definition.  
