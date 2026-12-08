@@ -1,4 +1,4 @@
-# Q4 · Public finances: Business rates sensitivity check — Jihye Hong
+# Q4 · Public finances: Business rates_ additional anaylsis based on Finn's brief_Jihye Hong
 
 **Data:** Inside Airbnb, London listings, 17 September 2026 (`20260917-London-listings.csv.gz`).  
 **Scope:** Supplement to Finn’s section 3b (Public finances), using the Q2 strict definition.  
