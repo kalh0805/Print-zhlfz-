@@ -1,6 +1,9 @@
 1. remover llisting of availability_365 = 0, and set the availability_365 = 0 listings as non active listing, then removed from future review.
 2. re clean the data by re run the code
-3. upload qmd file, everyond download and edit and re push to github.
+> Kai have done the 1&2 for q1 & q2, uploaded called
+
+> Q1&Q2_data_graphs
+3. upload qmd file, everyone download and edit and re push to github.
 4.  re write the q1-3 since the beginning data changed.
 5.  formal part for q4, briefing for q5.(finn,jihye)
 6.  try to submit the pdf during the weekend.
