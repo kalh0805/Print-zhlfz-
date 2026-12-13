@@ -1,39 +1,43 @@
-# Q4 Analysis
+## 4. Who would gain and who would pay?
 
-## 1. Stakeholders
+The proposal targets the right hosts, but its tax is a weak tool. Just 489 accounts with ten or more homes hold 64% of professional listings, so registration would reach most activity. A higher Council Tax would add little, miss part of the market and fall lightest where short lets cluster.
 
-Mayor, residents, city
+For the Mayor, registration offers visible action and gives boroughs the data to enforce the 90-night rule (Ferreri and Sanyal, 2018). The surcharge, however, duplicates what exists. All 33 London authorities already charge the maximum 100% premium on second homes, including short lets where nobody lives (Ministry of Housing, Communities and Local Government, 2024, 2026b). Going further would need Parliament. Any threshold is also a trap: the broad two-home test would catch the Mayor's own adviser, while three homes (Cosh, 2020) would spare the adviser but remove only 810 of 2,464 professional accounts.
 
-### 1.(a) Definition
+For residents, the effects differ by group. Long-term renters gain only if homes move to long-term letting. That needs a home that is nobody's main residence, long-term rent above short-let income after the surcharge, and no better option, such as business rates or month-long lets. The surcharge rarely tips that balance: half of Westminster's Band D (£525) is about 1% of a high-use professional listing's median estimated income there (£51,709). At most 8,700 listings could switch, about 2 per 1,000 dwellings. Enforcement is a stronger lever, since Berlin's limits on commercial listings returned homes to the rental market (Duso et al., 2024).
 
-"Mayor" and "City" are easy to understand, but "resident" needs to be categorized based on different purposes.
+Home-sharers are untouched, because neither definition covers room lets or the 17,931 accounts with a single entire home. This also exempts 3,993 single-home accounts estimated above 90 nights, which only enforcement can reach. Small landlords, by contrast, pay for the broad definition. It adds 1,989 accounts that let no home above 90 nights, taxing hosts who appear to follow the rule, and 55% of them have just two listings.
 
-### 1.(b) Resident
+Neighbours gain only where lets cluster, with 36 professional listings per 1,000 dwellings in the City against 0.4 in Havering. People waiting for social housing gain nothing directly. If the adviser's council home is a secure tenancy, subletting it is already a crime (Prevention of Social Housing Fraud Act 2013).
 
-"Tenants", "landlords", and "neighbors"
+For the city, a surcharge of half of Band D would raise at most £17.2 million a year on the strict definition, or £25.4 million on the broad one. Less would be collected, because 34% of professional listings appear to meet the business-rates test (HM Revenue & Customs, 2026) and would fall outside Council Tax. That is no lawful escape: London's 90-night exemption covers only homes liable for Council Tax (Ministry of Housing, Communities and Local Government, no date). The burden also runs back to front. Band D, from £1,028 in Wandsworth to £2,609 in Kingston upon Thames, is lowest where short lets are densest (Spearman's ρ = −0.71; Figure 2).
 
-## 2. Influencing factors
+The evidence therefore supports the proposal's aim but not its tool. The Mayor should keep the aim and change the tool (Section 6).
 
-### 2.(a) Direct Impacts
+![Figure 2](Q4_figure2_banddensity.png)
 
-- **(1) Increase in registrations:** 2,528–9,099 host accounts and 20,906–36,118 entire-home listings will require registration.
-- **(2) Increased Tax Burden:** Affected properties will face higher taxes.
+Figure 2. Band D Council Tax 2026/27 against listings of professional accounts (strict definition) per 1,000 dwellings, by borough; active listings only. Sources: Inside Airbnb (2026); Ministry of Housing, Communities and Local Government (2026a, 2026c).
 
-### 2.(b) Indirect Impacts
+### References
 
-- **(3) Landlord response:** Switching to medium-term rentals (30+ nights) or exiting the market.
-- **(4) Housing Market:** The number of properties available for long-term rent may increase.
-- **(5) Tourism and local economy:** Potential decrease in tourist accommodation and spending.
-- **(6) Political impact**
+Cosh, G. (2020) *Short-term and holiday letting in London*. Housing Research Note 2020/04. London: Greater London Authority. Available at: https://www.london.gov.uk/sites/default/files/housing_research_note_4-_short-term_and_holiday_letting_in_london.pdf (Accessed: 7 December 2026).
 
-## 3. Potential impacts
+Duso, T. et al. (2024) 'Airbnb and rental markets: evidence from Berlin', *Regional Science and Urban Economics*, 106, 104007. Available at: https://doi.org/10.1016/j.regsciurbeco.2024.104007.
 
-| Stakeholder | Pros | Cons |
-| --- | --- | --- |
-| **Mayor** | Takes the initiative and leads the debate (6); registration fills the data gap needed for enforcement (1) | The Mayor’s own adviser would be caught (6); higher Council Tax may be avoided, delivering less than expected (2;3); duplicates national registration schemes (1) |
-| **Renters** | Some homes in central boroughs may return to long-term renting (3;4) | The effect across London as a whole may be small (4) |
-| **Small landlords** | Residents who only occasionally let their own home are largely unaffected | With a two-home threshold, they would be caught and bear registration and tax costs (1;2) |
-| **Neighbours** | Less disturbance in streets with many short lets (3;4) | The benefits are concentrated in a few boroughs (4) |
-| **City** | Short-let data gives enforcement a firmer basis (1); possible extra tax revenue (2) | Landlords switch to business rates, so the expected tax revenue does not materialise (2;3); fewer accommodation options for visitors (5); short-let activity shifts to mid-term lets or other platforms (3) |
+Ferreri, M. and Sanyal, R. (2018) 'Platform economies and urban planning: Airbnb and regulated deregulation in London', *Urban Studies*, 55(15), pp. 3353–3368. Available at: https://doi.org/10.1177/0042098017751982.
 
-*Numbers in brackets refer to the impacts listed in Section 2.*
+HM Revenue & Customs (2026) *Apply for business rates for a self-catering property in England*. Available at: https://www.gov.uk/guidance/apply-for-business-rates-for-a-self-catering-property-in-england (Accessed: 8 December 2026).
+
+Inside Airbnb (2026) *London listings, 17 September 2026* [dataset]. Available at: https://orca.casa.ucl.ac.uk/~jreades/data/20260917-London-listings.csv.gz (Accessed: 8 December 2026).
+
+Ministry of Housing, Communities and Local Government (2024) *Guidance on the implementation of the council tax premiums on long-term empty homes and second homes*. Available at: https://www.gov.uk/government/publications/long-term-empty-homes-and-second-homes-council-tax-premiums-and-exceptions/guidance-on-the-implementation-of-the-council-tax-premiums-on-long-term-empty-homes-and-second-homes (Accessed: 7 December 2026).
+
+Ministry of Housing, Communities and Local Government (2026a) *Council Tax levels set by local authorities in England 2026 to 2027*. Available at: https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027 (Accessed: 8 December 2026).
+
+Ministry of Housing, Communities and Local Government (2026b) *Council Taxbase 2026 in England*. Available at: https://www.gov.uk/government/statistics/council-taxbase-2026-in-england (Accessed: 8 December 2026).
+
+Ministry of Housing, Communities and Local Government (2026c) *Live tables on dwelling stock (including vacants): Table 125*. Available at: https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants (Accessed: 8 December 2026).
+
+Ministry of Housing, Communities and Local Government (no date) *When is permission required?* Available at: https://www.gov.uk/guidance/when-is-permission-required (Accessed: 8 December 2026).
+
+*Prevention of Social Housing Fraud Act 2013*, c. 3. Available at: https://www.legislation.gov.uk/ukpga/2013/3 (Accessed: 8 December 2026).
