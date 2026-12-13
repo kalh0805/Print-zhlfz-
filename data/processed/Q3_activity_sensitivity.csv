@@ -1,0 +1,4 @@
+sample,total_listings,total_hosts,strict_hosts,strict_listings,broad_hosts,broad_listings,strict_percentage,broad_percentage,additional_hosts,additional_listings,coverage_gap_pp
+A: All entire-home listings,61074,34055,2528,20906,5161,32180,34.23060549497331,52.690179126960736,2633,11274,18.459573631987425
+B: Positive availability,43807,20735,2325,18417,4238,27310,42.04122628803616,62.34163489853219,1913,8893,20.300408610496035
+C: Positive availability and 2026 reviews,28548,14188,2114,14348,2971,17331,50.25921255429452,60.708280790248004,857,2983,10.449068235953483
