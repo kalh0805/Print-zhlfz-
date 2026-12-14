@@ -1,8 +1,7 @@
-# Airbnb in London: policy briefing for the Mayor
-
 ** initial draft for policy briefing**
 
 ---
+# Airbnb in London: policy briefing for the Mayor
 
 ## Q1. Is Airbnb ‘out of control’ in London?
 
