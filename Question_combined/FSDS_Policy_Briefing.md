@@ -22,18 +22,6 @@ Of the X Airbnb hosts operating in London, X are Professional Landlords, represe
 Professional Landlords are not homogeneous. Under analytical, non-official bands, small-scale operators (two to four listings) account for X% of the group and X% of its listings; medium-scale (five to nine), X% and X%; large-scale (ten to nineteen), X% and X%; and very large-scale (twenty or more), X% and X%. Weight is spread across portfolio sizes: hosts with two listings managed 13% of listings, those with four to ten 16%, and those with more than ten 15% (Cosh, 2020). A single registration threshold or tax rate would therefore reach operators of very different scale, so reach cannot be judged from group totals. www.london.gov.uk
 
 Professional activity is spatially uneven. The X boroughs with the most Professional Landlord listings are X, whereas those where they form the largest share of local Airbnb supply are X. Entire homes they manage equal X% of dwelling stock in X. Earlier evidence points centrally: in 2019, Airbnb entire homes equalled 5.4% of Westminster's dwellings (Cosh, 2020), and professional hosts dominate city centres, including London's (Kirchner and Pohl, 2024). Local policy exposure will therefore differ. These data measure professional activity, not ownership or Council Tax liability, which is where enforceability assessment must begin. www.london.gov.uklink.springer.com
-
-
-**Evidence table — operational definitions in the analysis notebook (cells 16–17)**
-
-| Measure | Broad: at least 2 active entire-home listings | High-use: broad listings individually exceeding 90 estimated nights |
-|---|---:|---:|
-| Host accounts | 4,453 | 2,464 |
-| Listing records | 28,845 | 8,700 |
-| Share of active entire-home listings | 61.67% | 18.60% |
-
-* These definitions are shown without rewriting Kai's draft. See review notes for the difference between all listings and entire-home listings.
-
 ---
 
 ## Q3: How many properties would be affected by the opposition’s proposal?
@@ -61,14 +49,6 @@ Among the additional host accounts covered by the Broad scenario, 1,102 have exa
 
 This suggests that a policy based solely on portfolio size could extend registration requirements to a substantial number of smaller operators with relatively limited estimated rental activity.
 
-| Portfolio size | All hosts | Strict hosts | Strict listings | Broad hosts | Broad listings |
-|---|---:|---:|---:|---:|---:|
-| 1 | 17,931 | 0 | 0 | 0 | 0 |
-| 2 | 1,912 | 810 | 1,106 | 1,912 | 3,824 |
-| 3–4 | 1,149 | 666 | 1,359 | 1,149 | 3,859 |
-| 5–9 | 745 | 499 | 1,624 | 745 | 4,799 |
-| 10+ | 647 | 489 | 4,611 | 647 | 16,363 |
-
 ### Illustrative financial impact
 
 Assuming an additional Council Tax charge equivalent to 50% of the local Band D rate, the estimated annual financial exposure is:
@@ -78,14 +58,6 @@ Assuming an additional Council Tax charge equivalent to 50% of the local Band D 
 - Additional financial exposure: £17.83 million.
 
 Accounts with exactly two listings account for 14.34% of the additional charges, while accounts with ten or more listings account for 56.38%.
-
-| Portfolio size | Additional hosts | Additional listings | Share of additional modelled charges |
-|---|---:|---:|---:|
-| 1 | 0 | 0 | 0.00% |
-| 2 | 1,102 | 2,718 | 14.34% |
-| 3–4 | 483 | 2,500 | 13.06% |
-| 5–9 | 246 | 3,175 | 16.22% |
-| 10+ | 158 | 11,752 | 56.38% |
 
 ### Policy implications
 
@@ -118,6 +90,9 @@ Neighbours gain only where lets cluster, with 36 professional listings per 1,000
 For the city, a surcharge of half of Band D would raise at most £17.2 million a year on the strict definition, or £25.4 million on the broad one. Less would be collected, because 34% of professional listings appear to meet the business-rates test (HM Revenue & Customs, 2026) and would fall outside Council Tax. That is no lawful escape: London's 90-night exemption covers only homes liable for Council Tax (Ministry of Housing, Communities and Local Government, no date). The burden also runs back to front. Band D, from £1,028 in Wandsworth to £2,609 in Kingston upon Thames, is lowest where short lets are densest (Spearman's ρ = −0.71; Figure 2).
 
 The evidence therefore supports the proposal's aim but not its tool. The Mayor should keep the aim and change the tool (Section 6).
+![Figure 2](Q4_figure2_banddensity.png)
+
+Figure 2. Band D Council Tax 2026/27 against listings of professional accounts (strict definition) per 1,000 dwellings, by borough; active listings only. Sources: Inside Airbnb (2026); Ministry of Housing, Communities and Local Government (2026a, 2026c).
 
 ---
 
