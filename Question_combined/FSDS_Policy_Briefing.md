@@ -1,4 +1,4 @@
-**Internal group working draft | CASA0013 | December 2026**
+**Internal group working draft | before submission
 
  Airbnb in London: policy briefing for the Mayor
 
