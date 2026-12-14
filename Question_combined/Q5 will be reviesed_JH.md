@@ -1,6 +1,6 @@
 ## Q5. Can the story be reframed as a positive one about social mobility or housing opportunity?
 
-**Target:** To assess whether the debate surrounding the opposition's proposed professional landlord registration scheme and Council Tax increase can be reframed as an opportunity to improve social mobility and housing opportunities for Londoners, and to propose an appropriate response for the Mayor.
+**Target:** To assess whether the story surrounding the opposition's proposed professional landlord registration scheme and Council Tax increase can be reframed as an opportunity to improve social mobility and housing opportunities for Londoners, and to propose an appropriate response for the Mayor.
 
 ### A. Social Mobility: Access to Economic Opportunities
 
