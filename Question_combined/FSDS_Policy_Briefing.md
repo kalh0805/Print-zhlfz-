@@ -34,10 +34,6 @@ Professional activity is spatially uneven. The X boroughs with the most Professi
 
 * These definitions are shown without rewriting Kai's draft. See review notes for the difference between all listings and entire-home listings.
 
-**Existing notebook figure (unaltered), cell 20.**
-
-![Q2_broad_strict_borough](figures/Q2_broad_strict_borough.png)
-
 ---
 
 ## Q3: How many properties would be affected by the opposition’s proposal?
