@@ -18,4 +18,4 @@ Registration based on the number of listings also has limitations. It would excl
 
 ### Public Accountability
 
-The adviser's use of council-owned housing should be investigated separately.The case offers grounds for examining how legitimate home-sharing can be protected and commercial short-term letting better regulated. However, the available evidence does not justify claims of improved social mobility or additional affordable housing.
+The adviser's use of council-owned housing should be investigated separately. The case offers grounds for examining how legitimate home-sharing can be protected and commercial short-term letting better regulated. However, the available evidence does not justify claims of improved social mobility or additional affordable housing.
