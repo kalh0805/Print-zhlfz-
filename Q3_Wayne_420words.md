@@ -19,9 +19,3 @@ The estimates assume that each listing represents a separately taxable Band D dw
 The occupancy threshold also matters. Raising it from 60 to 120 nights reduces strict coverage by 40%, from 10,989 to 6,584 listings. Across four samples using different availability and review criteria, broad coverage consistently exceeds strict coverage by 33 to 44 percentage points.
 
 The Mayor could combine portfolio size with letting intensity to focus the surcharge on frequently let properties. This would limit the risk of imposing additional costs on occasional operators while retaining a way to identify intensive letting within larger portfolios.
-
-## References
-
-- Inside Airbnb (2026). [London listings and reviews, September 2026](https://insideairbnb.com/get-the-data/).
-- MHCLG (2026a). [Council Tax levels set by local authorities in England 2026 to 2027](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027).
-- MHCLG (2026b). [Council Taxbase 2026 in England](https://www.gov.uk/government/statistics/council-taxbase-2026-in-england).
