@@ -1,6 +1,6 @@
 ## Q5. Can the story be reframed as a positive one about social mobility or housing opportunity?
 
-The adviser's case is difficult to defend on social mobility grounds, particularly during an election campaign. However, the controversy raises a wider question about who benefits from short-term letting and how London's housing is used.
+The controversy raises a wider question about who benefits from short-term letting and how London's housing is used.
 
 ### Social Mobility
 Home-sharing can provide residents with additional income. Yet 19.9% of active entire-home host accounts manage 61.7% of entire-home listings (Q2–Q3).
