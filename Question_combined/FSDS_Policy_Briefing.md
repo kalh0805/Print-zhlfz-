@@ -11,15 +11,6 @@ An even more significant change lies in who is operating in this market. In 2015
 
 Regulatory design is the first weakness. Entire-home letting beyond 90 nights a year requires planning permission (Sardo, 2025; London Councils, 2024). The 2015 reform required no registration, so lawful hosts notify no one (Ferreri and Sanyal, 2018), and in 2024 no national register existed (London Councils, 2024). Authorities cannot readily identify operators. Enforcement capacity is the second. Officers in four inner boroughs doubted they could evidence breaches (Ferreri and Sanyal, 2018), and London Councils (2024) reports complaint-driven action and rare prosecutions, as proving a 91st night is difficult. Compliance is the third. At least 11% of lets appeared to exceed 90 nights in September 2022, probably more, especially in central boroughs (London Councils, 2024); approximately X% of our entire-home listings have estimated occupancy above 90 nights, indicating probable, not proven, breach. The council-owned case raises fairness concerns where 320,000 households await social housing (London Councils, 2024), but shows a governance gap, not market-wide misuse.
 
-
-**Existing notebook figure (unaltered), cell 13.**
-
-![Q1_active_entire_home_map](figures/Q1_active_entire_home_map.png)
-
-**Existing notebook figure (unaltered), cell 14.**
-
-![Q1_borough_listings](figures/Q1_borough_listings.png)
-
 ---
 
 ## Q2. How many professional landlords are there?
