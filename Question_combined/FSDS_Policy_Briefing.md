@@ -1,51 +1,17 @@
-# [ADDED – AI] Airbnb in London: policy briefing for the Mayor
+**Internal group working draft | CASA0013 | December 2026**
 
-**[ADDED – AI] Internal group working draft | CASA0013 | December 2026**
+ Airbnb in London: policy briefing for the Mayor
 
-> **[ADDED – AI] Editorial convention:** Every added heading, table, figure placement and editorial note is labelled `[ADDED – AI]`. Original contributor prose is retained verbatim, including placeholders, wording and references. Notebook code is omitted; original stored outputs are used. This is a compilation for group review, not a submission-ready report.
-
-**[ADDED – AI] Contents:** [Q1](#added--ai-q1-is-airbnb-out-of-control-in-london) · [Q2](#added--ai-q2-how-many-professional-landlords-are-there) · [Q3](#q3-how-many-properties-would-be-affected-by-the-oppositions-proposal) · [Q4](#4-who-would-gain-and-who-would-pay) · [Q5](#q5-can-the-story-be-reframed-as-a-positive-one-about-social-mobility-or-housing-opportunity) · [Review notes](#added--ai-editorial-review-notes) · [Appendix](#added--ai-working-appendix-not-for-final-submission)
-
-## [ADDED – AI] Evidence at a glance
-
-| Measure | Stored result | Source |
-|---|---:|---|
-| All listing records | 91,954 | Q1/Q2 notebook, cell 6 |
-| Active listing records | 67,892 | Q1/Q2 notebook, cell 6 |
-| Active entire-home listings | 46,776 | Q1/Q2 notebook, cell 7 |
-| Active entire-home host accounts | 22,384 | Q1/Q2 notebook, cell 16 |
-| Broad professional accounts | 4,453 | Q1/Q2 notebook, cell 16 |
-| Broad professional listings | 28,845 | Q1/Q2 notebook, cell 16 |
-| High-use multi-listing entire-home records | 8,700 | Q1/Q2 notebook, cell 17 |
-
-* [ADDED – AI] Listing records and host accounts are not verified properties or owners. Active status follows the team's analytical filter. These values are provided separately rather than inserted into Kai's text.
-
----
-
-## [ADDED – AI] Q1. Is Airbnb ‘out of control’ in London?
-
-**[ADDED – AI] Source: Kai, original draft (unchanged).**
+## Q1. Is Airbnb ‘out of control’ in London?
 
 London is one of Europe's ten largest Airbnb destinations (Demir and Emekli, 2021): our data record X listings, and London Councils (2024) estimated at least 43,000 short-term lets in 2022, about one in 85 homes. The X boroughs with the highest concentration hold X% of listings, echoing 2016 evidence that Airbnb offers equaled about 2.7% of Westminster's dwellings (Ferreri and Sanyal, 2018). Growth becomes a policy concern when it concentrates where housing is scarce and oversight is thin. 
 
 An even more significant change lies in who is operating in this market. In 2015–16, 51.3% of London’s listings were whole-unit rentals, while 41.3% were multi-unit listings (Ferreri and Sanyal, 2018); Demir and Emekli (2021) found that multi-unit landlords are becoming increasingly prominent among major European destinations. Today, whole-unit rentals account for X% of London’s listings; If landlords with at least two listings are considered professional operators, then X% of landlords manage X% of the listings. This proxy indicator reflects business activity rather than property ownership. Short-term rentals of entire homes conflict most directly with residential use, so professional operators naturally become the focus of regulatory attention; Kim and Yeon (2025) linked Airbnb activity to the impact on London housing prices and called for targeted regulation.
 
-Regulatory design is the first weakness. Entire-home letting beyond 90 nights a year requires planning permission (Sardo, 2025; London Councils, 2024). The 2015 reform required no registration, so lawful hosts notify no one (Ferreri and Sanyal, 2018), and in 2024 no national register existed (London Councils, 2024). Authorities cannot readily identify operators. Enforcement capacity is the second. Officers in four inner boroughs doubted they could evidence breaches (Ferreri and Sanyal, 2018), and London Councils (2024) reports complaint-driven action and rare prosecutions, as proving a 91st night is difficult. Compliance is the third. At least 11% of lets appeared to exceed 90 nights in September 2022, probably more, especially in central boroughs (London Councils, 2024); approximately X% of our entire-home listings have estimated occupancy above 90 nights, indicating probable, not proven, breach. The council-owned case raises fairness concerns where 320,000 households await social housing (London Councils, 2024), but shows a governance gap, not market-wide misuse.
+Regulatory design is the first weakness. Entire-home letting beyond 90 nights a year requires planning permission (Sardo, 2025; London Councils, 2024). The 2015 reform required no registration, so lawful hosts notify no one (Ferreri and Sanyal, 2018), and in 2024 no national register existed (London Councils, 2024). Authorities cannot readily identify operators. Enforcement capacity is the second. Officers in four inner boroughs doubted they could evidence breaches (Ferreri and Sanyal, 2018), and London Councils (2024) reports complnt-driven action and rare prosecutions, as proving a 91st night is difficult. Compliance is the third. At least 11% of lets appeared to exceed 90 nights in September 2022, probably more, especially in central boroughs (London Councils, 2024); approximately X% of our entire-home listings have estimated occupancy above 90 nights, indicating probable, not proven, breach. The council-owned case raises fairness concerns where 320,000 households await social housing (London Councils, 2024), but shows a governance gap, not market-wide misuse.
 
 
-**[ADDED – AI] Existing notebook figure (unaltered), cell 13.**
-
-![Q1_active_entire_home_map](figures/Q1_active_entire_home_map.png)
-
-**[ADDED – AI] Existing notebook figure (unaltered), cell 14.**
-
-![Q1_borough_listings](figures/Q1_borough_listings.png)
-
----
-
-## [ADDED – AI] Q2. How many professional landlords are there?
-
-**[ADDED – AI] Source: Kai, original draft (unchanged).**
+Q2. How many professional landlords are there?
 
 Airbnb data identify operators only by Host ID, so landlords, professional hosts and agencies cannot be distinguished. We  uses an operational, activity-based definition, not an official or legal one: a Professional Landlord is any Host ID managing at least two Airbnb listings. We assume that owners delegating one dwelling to an agency are engaged in commercial letting; such listings fall under the agency's account. Multi-listing is a recognised commercial indicator: the Greater London Authority treats hosts with more than two listings as likely commercial (Cosh, 2020), Kirchner and Pohl (2024) classify hosts with more than one listing as professional, and Shabrina, Arcaute and Batty (2022) link multi-listing to possible misuse. Results count qualifying accounts, not verified owners. www.london.gov.uk +2
 
@@ -56,12 +22,7 @@ Professional Landlords are not homogeneous. Under analytical, non-official bands
 Professional activity is spatially uneven. The X boroughs with the most Professional Landlord listings are X, whereas those where they form the largest share of local Airbnb supply are X. Entire homes they manage equal X% of dwelling stock in X. Earlier evidence points centrally: in 2019, Airbnb entire homes equalled 5.4% of Westminster's dwellings (Cosh, 2020), and professional hosts dominate city centres, including London's (Kirchner and Pohl, 2024). Local policy exposure will therefore differ. These data measure professional activity, not ownership or Council Tax liability, which is where enforceability assessment must begin. www.london.gov.uklink.springer.com
 
 
-
-
-
-
-
-**[ADDED – AI] Evidence table — operational definitions in the analysis notebook (cells 16–17)**
+** Evidence table — operational definitions in the analysis notebook (cells 16–17)**
 
 | Measure | Broad: at least 2 active entire-home listings | High-use: broad listings individually exceeding 90 estimated nights |
 |---|---:|---:|
@@ -69,15 +30,10 @@ Professional activity is spatially uneven. The X boroughs with the most Professi
 | Listing records | 28,845 | 8,700 |
 | Share of active entire-home listings | 61.67% | 18.60% |
 
-* [ADDED – AI] These definitions are shown without rewriting Kai's draft. See review notes for the difference between all listings and entire-home listings.
-
-**[ADDED – AI] Existing notebook figure (unaltered), cell 20.**
+** Existing notebook figure (unaltered), cell 20.**
 
 ![Q2_broad_strict_borough](figures/Q2_broad_strict_borough.png)
 
----
-
-**[ADDED – AI] Source: Wayne, Q3 notebook cell 36 (unchanged). Other original Markdown cells are retained in the working appendix.**
 
 ## Q3: How many properties would be affected by the opposition’s proposal?
 
@@ -120,8 +76,6 @@ for professional activity.
 
 The financial estimates assume one taxable dwelling per listing and use local Band D rates as a benchmark. Actual tax liabilities, existing premiums, exemptions and behavioural responses cannot be established from the available data.
 
-**[ADDED – AI] Wayne’s original scenario table, extracted unchanged from cell 31:**
-
 | Indicator | Strict | Broad |
 |---|---:|---:|
 | Host accounts | 2,464 | 4,453 |
@@ -129,15 +83,15 @@ The financial estimates assume one taxable dwelling per listing and use local Ba
 | Listing coverage | 18.60% | 61.67% |
 | Illustrative annual charges | £7.59m | £25.42m |
 
-**[ADDED – AI] Existing notebook figure (unaltered), cell 29.**
+**Existing notebook figure (unaltered), cell 29.**
 
 ![Q3_additional_charges_by_portfolio_50pct](figures/Q3_additional_charges_by_portfolio_50pct.png)
 
-**[ADDED – AI] Existing notebook figure (unaltered), cell 21.**
+** Existing notebook figure (unaltered), cell 21.**
 
 ![Q3_additional_coverage_top10](figures/Q3_additional_coverage_top10.png)
 
-**[ADDED – AI] Original sensitivity section (Wayne, cell 35):**
+** Original sensitivity section **
 
 ## Sensitivity to the estimated-occupancy threshold
 
@@ -159,10 +113,6 @@ A lower threshold would extend coverage to more occasional operators, while a hi
 
 Estimated occupancy is modelled over a rolling 365-day period and cannot establish actual calendar-year letting activity or legal non-compliance.
 
----
-
-**[ADDED – AI] Source: Finn, original Q4 draft (unchanged). References are placed after Q5. The original relative figure link is preserved.**
-
 ## 4. Who would gain and who would pay?
 
 The proposal targets the right hosts, but its tax is a weak tool. Just 489 accounts with ten or more homes hold 64% of professional listings, so registration would reach most activity. A higher Council Tax would add little, miss part of the market and fall lightest where short lets cluster.
@@ -182,12 +132,6 @@ The evidence therefore supports the proposal's aim but not its tool. The Mayor s
 ![Figure 2](Q4_figure2_banddensity.png)
 
 Figure 2. Band D Council Tax 2026/27 against listings of professional accounts (strict definition) per 1,000 dwellings, by borough; active listings only. Sources: Inside Airbnb (2026); Ministry of Housing, Communities and Local Government (2026a, 2026c).
-
-
-
----
-
-**[ADDED – AI] Source: Jihye, original Q5 draft (unchanged in this compilation).**
 
 ## Q5. Can the story be reframed as a positive one about social mobility or housing opportunity?
 
@@ -219,42 +163,6 @@ The adviser's use of council-owned housing should be investigated separately.
 
 The case offers grounds for examining how legitimate home-sharing can be protected and commercial short-term letting better regulated. However, the available evidence does not justify claims of improved social mobility or additional affordable housing.
 
-
----
-
-## [ADDED – AI] Editorial review notes
-
-These are compilation notes, not changes to the contributors' arguments.
-
-| Issue | Check before finalisation |
-|---|---|
-| Q1/Q2 placeholders | Kai's X values remain untouched. Select matching denominators before filling them. |
-| Q2 definition | Draft says at least two Airbnb listings; the notebooks count at least two retained entire-home listings. Confirm intended definition. |
-| Q3 versus Q4 strict coverage | Wayne counts 8,700 individually high-use listings (£7.59m at 50% Band D). Finn counts all 19,672 entire-home listings of the 2,464 strict host accounts (£17.2m). Both are different coverage scenarios; do not combine them as one estimate. |
-| Q4 existing legal claims | Retained verbatim; the legal and tax claims have not been independently verified for this compilation. |
-| Q4 Section 6 | Original cross-reference is retained; no Section 6 draft was supplied. |
-| Q5 | Estimates above 90 nights do not prove breaches. Geography describes potential exposure, not observed housing returns. |
-| References | [ADDED – AI] Consolidated references at the end; confirm the exact London Councils source for the 11% figure and the Sardo citation with Kai. Gyódi is cited in working notes only. BibTeX keys still need group verification. |
-| Figures | All extracted figures are original notebook outputs. For final Quarto submission, reproduce chosen figures and tables from Python cells and keep the code hidden in the rendered report. |
-| Length | This working draft deliberately retains repeated material and notes. Review the final 2,500-word limit including references after group approval. |
-
-**[ADDED – AI] Assessment alignment:** The five-question structure is retained, quantitative evidence and visualisations accompany the relevant questions, and unresolved assumptions are visible. The public [FSDS content guidance](https://jreades.github.io/fsds/assessments/content.html) and [resources/template guidance](https://jreades.github.io/fsds/assessments/resources.html) were consulted. The public pages are dated 2025; use the current course brief for submission requirements. This Markdown file is for GitHub review, not a substitute for the required reproducible Quarto/PDF submission.
-
----
-
-## [ADDED – AI] Working appendix (not for final submission)
-
-Original working notes and alternative drafts are preserved below so no contributor's content is lost. They are not additional policy conclusions.
-
-### [ADDED – AI] Kai: original Q2 discarded notes
-
-### From here are the notes of Professional Landlord discard from final
-
-readings
-[This has a define of have more than 3 property is a professional landlord ](https://www.london.gov.uk/sites/default/files/housing_research_note_4-_short-term_and_holiday_letting_in_london.pdf)
-
-(JH_reveiw the reading) 
-
 - In the report, professional hosts are operationally defined as hosts managing three or more active Airbnb listings. This threshold is informed by Cosh (2020, p.17), who suggests that hosts managing more than two listings are likely to operate on a commercial basis.
   
 -	In October 2018, there were 45,980 homes in London recorded as second homes, around 1.3% of the total housing stock. Only a very small proportion of homeowners, therefore, own more than two properties in London, so it is reasonable to assume that most of the hosts linked to more than two listings manage them on a commercial basis. 
@@ -265,7 +173,7 @@ readings
 
 [ professional landlord and data/ mapping for london ](https://link.springer.com/article/10.1007/s11609-024-00542-3#Sec2)
 
-(JH) Focused on identifying who dominates the Airbnb marketplace across different cities and periods, distinguishing between professional and amateur listings: show an increasing dominance of professional listing in most cases.
+Focused on identifying who dominates the Airbnb marketplace across different cities and periods, distinguishing between professional and amateur listings: show an increasing dominance of professional listing in most cases.
 
 - Amateur host: rent out surplus rooms on a short-term basis or offer their entire home during their own absence.  => aimed to sharing economy 
 - Professional hosts (Including Super host): economic, organizational resources
@@ -394,8 +302,6 @@ Four samples are compared to assess how different activity criteria affect estim
 
 Host portfolio sizes and policy eligibility are recalculated independently for each sample.
 
-**[ADDED – AI] Original notebook cell 42 (unchanged).**
-
 ### Interpretation of activity-based sensitivity analysis
 
 The main cleaned sample (Sample B), consistent with Q1 and Q2, contains 46,776 entire-home listings. Under the Strict scenario, 18.60% of listings are covered, compared with 61.67% under the Broad scenario.
@@ -408,35 +314,8 @@ Across all four samples, the difference between the two policy scenarios ranges 
 
 Zero availability does not necessarily indicate inactivity, and the absence of reviews does not establish that a property has not been rented. Sample B is therefore retained as the main analytical sample, while the other samples serve as sensitivity checks.
 
-**[ADDED – AI] Existing notebook figure (unaltered), cell 9.**
 
-![Q3_listing_coverage_by_size](figures/Q3_listing_coverage_by_size.png)
-
-**[ADDED – AI] Existing notebook figure (unaltered), cell 10.**
-
-![Q3_host_coverage_by_size](figures/Q3_host_coverage_by_size.png)
-
-**[ADDED – AI] Existing notebook figure (unaltered), cell 41.**
-
-![Q3_activity_sensitivity](figures/Q3_activity_sensitivity.png)
-
-### [ADDED – AI] Data-cleaning cross-check
-
-| Stored output | Value |
-|---|---:|
-| Total reviews | 2,323,969 |
-| Reviews since January 2026 | 437,918 |
-| Listings with recent reviews | 44,363 |
-| Non-active listings | 24,062 |
-| Active listings | 67,892 |
-| Active entire-home listings | 46,776 |
-| Distinct entire-home host accounts | 22,384 |
-
-Source: Q3_Data_Cleaning_Check(2).ipynb, cell 5. No code rerun.
-
----
-
-## References
+## References (Should check the sources and the citation style before submition)
 
 **[ADDED – AI]** Consolidated and alphabetised in Harvard Cite Them Right style. Finn’s existing reference entries are retained verbatim; newly identified entries are marked below. The Sardo match and the precise London Councils source for the 11% statistic require author confirmation. Gyódi is a working-appendix source only.
 
