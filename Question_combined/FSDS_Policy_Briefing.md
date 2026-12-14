@@ -315,7 +315,7 @@ Across all four samples, the difference between the two policy scenarios ranges 
 Zero availability does not necessarily indicate inactivity, and the absence of reviews does not establish that a property has not been rented. Sample B is therefore retained as the main analytical sample, while the other samples serve as sensitivity checks.
 
 
-## References (Should check the sources and the citation style before submition)
+## References (Should check the sources and the citation style before submission)
 
 **[ADDED – AI]** Consolidated and alphabetised in Harvard Cite Them Right style. Finn’s existing reference entries are retained verbatim; newly identified entries are marked below. The Sardo match and the precise London Councils source for the 11% statistic require author confirmation. Gyódi is a working-appendix source only.
 
