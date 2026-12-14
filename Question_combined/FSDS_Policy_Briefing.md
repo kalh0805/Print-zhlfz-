@@ -22,6 +22,7 @@ Of the X Airbnb hosts operating in London, X are Professional Landlords, represe
 Professional Landlords are not homogeneous. Under analytical, non-official bands, small-scale operators (two to four listings) account for X% of the group and X% of its listings; medium-scale (five to nine), X% and X%; large-scale (ten to nineteen), X% and X%; and very large-scale (twenty or more), X% and X%. Weight is spread across portfolio sizes: hosts with two listings managed 13% of listings, those with four to ten 16%, and those with more than ten 15% (Cosh, 2020). A single registration threshold or tax rate would therefore reach operators of very different scale, so reach cannot be judged from group totals. www.london.gov.uk
 
 Professional activity is spatially uneven. The X boroughs with the most Professional Landlord listings are X, whereas those where they form the largest share of local Airbnb supply are X. Entire homes they manage equal X% of dwelling stock in X. Earlier evidence points centrally: in 2019, Airbnb entire homes equalled 5.4% of Westminster's dwellings (Cosh, 2020), and professional hosts dominate city centres, including London's (Kirchner and Pohl, 2024). Local policy exposure will therefore differ. These data measure professional activity, not ownership or Council Tax liability, which is where enforceability assessment must begin. www.london.gov.uklink.springer.com
+
 ---
 
 ## Q3: How many properties would be affected by the opposition’s proposal?
