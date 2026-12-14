@@ -23,14 +23,14 @@ Place the following original files in the notebook's working directory:
 
 | File | Purpose |
 |---|---|
-| `20260917-London-listings.csv` | Identify entire-home listings, host portfolio sizes, boroughs and estimated occupancy. |
+| `20260917-London-listings.csv` | Identify entire-home listings, host portfolio sizes, boroughs, availability and estimated occupancy. |
+| `20260917-London-reviews.csv` | Identify listings with at least one recorded review since 1 January 2026 for activity-based data cleaning. |
 | `Tables_1-9_2026-27.ods` | Obtain borough-level annual Band D Council Tax charges from worksheet `Table_9`. |
 | `2026_Local_Authority_Drop_Down.xlsx` | Obtain existing second-home premium information from worksheet `Second Homes Data`. |
 
-Sources and processing details are documented in the Q3 data sources
-section below.
+Sources and processing details are documented in the Q3 data sources section below.
 
-The notebook generates the processed CSV files and figures; these outputs are not required as inputs.
+The notebook generates the processed CSV files and figures. These outputs are not required as inputs.
 
 ## Notes
 Large raw data files are stored locally and are not committed to GitHub.
@@ -78,9 +78,13 @@ Large raw input files are retained locally.
 
 ### Airbnb data
 
-Q3 uses `20260917-London-listings.csv`, the London detailed listings snapshot dated 17 September 2026 from Inside Airbnb.
+Q3 uses two September 2026 datasets from Inside Airbnb, consistent with Q1 and Q2.
 
 Source: https://insideairbnb.com/get-the-data/
+
+**1. Detailed listings**
+
+File: `20260917-London-listings.csv`
 
 Fields used:
 - `id`
@@ -89,11 +93,39 @@ Fields used:
 - `neighbourhood_cleansed`
 - `estimated_occupancy_l365d`
 - `availability_365`
-- `number_of_reviews_ltm`
-- `last_review`
-- `last_scraped`
 
-The analysis selects entire-home listings. Portfolio size refers to the number of London entire-home listing records associated with each host account.
+**2. Detailed reviews**
+
+File: `20260917-London-reviews.csv`
+
+Fields used:
+- `listing_id`
+- `date`
+
+### Data cleaning and sample selection
+
+Review records dated on or after 1 January 2026 are identified and matched to listings using their listing IDs.
+
+Consistent with Q1 and Q2, listings are excluded only when both conditions are satisfied:
+
+- Zero availability over the following 365 days.
+- No recorded reviews since 1 January 2026.
+
+This approach retains listings with evidence of either future availability or recent review activity.
+
+| Data cleaning stage | Number of records |
+|---|---:|
+| Original Airbnb listings | 91,954 |
+| Excluded listings | 24,062 |
+| Retained listings | 67,892 |
+| Retained entire-home listings | 46,776 |
+| Distinct entire-home host accounts | 22,384 |
+
+The main analytical sample includes 2,969 entire-home listings with zero availability but at least one recorded review since 1 January 2026.
+
+Portfolio size refers to the number of retained London entire-home listing records associated with each host account.
+
+Availability and review activity are used as indicators of potential listing activity. Neither establishes continuous operation.
 
 ### Council Tax data
 
@@ -135,13 +167,13 @@ These two CSV files are London subsets extracted in our notebook, rather than or
 - `Q3_illustrative_cost_by_portfolio_50pct.csv`: illustrative annual charges by portfolio size under a 50% additional-charge assumption.
 - `Q3_occupancy_threshold_sensitivity.csv`: coverage using estimated occupancy thresholds of more than 60, 90 and 120 nights.
 - `Q3_activity_sensitivity.csv`: Comparison of policy coverage across alternative availability and review-based samples.
-- `Q3_activity_sensitivity.png`: Visual comparison of coverage percentages under the three activity samples.
+- `Q3_activity_sensitivity.png`: Visual comparison of policy coverage percentages across four alternative activity samples.
 
 Processed CSV files are stored in `data/processed/`. Charts are stored in `figures/`.
 
 ### Reproducing the analysis
 
-The notebook currently reads input files relative to its working directory. Place the three original files listed above in that directory and run the notebook from the first cell.
+The notebook reads input files relative to its working directory. Place the four original files listed above in that directory and run the notebook from the first cell.
 
 Reading the ODS file requires `odfpy`; reading the XLSX file requires `openpyxl`, in addition to the libraries imported in the notebook.
 
@@ -157,21 +189,50 @@ The second-home premium data provide policy context. They cannot identify which 
 
 ### Policy coverage definitions
 
-- Strict: At least two entire-home listings in London, with at least one exceeding 90 estimated occupied nights over the preceding 365 days.
-- Broad: At least two entire-home listings in London, regardless of estimated occupancy.
+Two alternative policy scenarios are examined to estimate the potential coverage of the opposition's proposal.
 
-All entire-home listings associated with qualifying accounts are counted within each sample.
+**Strict scenario**
+
+An entire-home listing is included when both conditions are met:
+
+- The host account has at least two retained entire-home listings in London.
+- The individual listing has an estimated occupancy exceeding 90 nights over the preceding 365 days.
+
+Only individual listings satisfying both conditions are counted.
+
+**Broad scenario**
+
+All retained entire-home listings associated with host accounts managing at least two such listings in London are included, regardless of estimated occupancy.
+
+### Main policy coverage results
+
+| Scenario | Host accounts | Entire-home listings | Listing coverage |
+|---|---:|---:|---:|
+| Strict | 2,464 | 8,700 | 18.60% |
+| Broad | 4,453 | 28,845 | 61.67% |
+
+The Broad scenario covers an additional 1,989 host accounts and 20,145 listing records compared with the Strict scenario.
 
 ### Activity-based sensitivity analysis
 
-The September 2026 dataset was collected between 18 and 23 September.
+The September 2026 dataset was collected between 18 and 23 September 2026.
 
-Three samples are compared:
+Four samples are compared to assess how alternative activity filters affect estimated policy coverage.
 
 - Sample A: All entire-home listings (61,074).
-- Sample B: Listings with positive availability over the following 365 days (43,807).
-- Sample C: Listings with positive availability and at least one recorded review since 1 January 2026 (28,548).
+- Sample B: Main cleaned sample with positive availability or at least one recorded review since 1 January 2026 (46,776).
+- Sample C: Listings with positive availability over the following 365 days (43,807).
+- Sample D: Listings with positive availability and at least one recorded review since 1 January 2026 (28,548).
+
+| Sample | Strict coverage | Broad coverage |
+|---|---:|---:|
+| A | 14.36% | 52.69% |
+| B | 18.60% | 61.67% |
+| C | 18.60% | 62.34% |
+| D | 27.71% | 60.71% |
 
 Host portfolio sizes and policy eligibility are recalculated independently for each sample.
+
+Sample B is retained as the main analytical sample to ensure consistency with Q1 and Q2.
 
 Zero availability does not necessarily indicate inactivity, and the absence of reviews does not establish that no bookings occurred.
