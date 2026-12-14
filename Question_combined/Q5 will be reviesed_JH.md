@@ -39,8 +39,6 @@ The adviser's existing regulatory breach, as established in the scenario, must b
 
 ### Overall Assessment
 
-The debate could be reframed as an opportunity to protect residents' legitimate economic opportunities while expanding meaningful residential access.
-
+The story could be reframed as an opportunity to protect residents' legitimate economic opportunities while expanding meaningful residential access.
 Registration and enforcement provide potential mechanisms for pursuing these objectives, while the housing benefits of additional Council Tax remain uncertain.
-
 The available evidence supports the rationale for this reframing but does not establish actual improvements in social mobility or housing accessibility.
