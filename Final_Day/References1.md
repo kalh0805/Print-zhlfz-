@@ -1,5 +1,7 @@
 ## References
 
+Clyde & Co (2026) *England's short-let registration scheme: what the March 2027 launch means for serviced apartment providers*. Available at: https://www.clydeco.com/en/insights/2026/10/england-s-short-let-registration-scheme-what-the-m (Accessed: 15 December 2026).
+
 Cosh, G. (2020) *Short-term and holiday letting in London*. Housing Research Note 2020/04. London: Greater London Authority. Available at: https://www.london.gov.uk/sites/default/files/housing_research_note_4-_short-term_and_holiday_letting_in_london.pdf (Accessed: 7 December 2026).
 
 Demir, E. and Emekli, G. (2021) 'Is Airbnb no longer a sharing economy platform? Evidence from Europe's top 10 Airbnb destinations', *Anatolia*, 32(3), pp. 470–488. Available at: https://doi.org/10.1080/13032917.2021.1890626.
