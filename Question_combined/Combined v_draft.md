@@ -76,50 +76,34 @@ Figure 2. Band D Council Tax 2026/27 against listings of professional accounts (
 
 ## Q5. Can the story be reframed as a positive one about social mobility or housing opportunity?
 
-**Target:** To assess whether the story surrounding the opposition's proposed professional landlord registration scheme and Council Tax increase can be reframed as an opportunity to improve social mobility and housing opportunities for Londoners, and to propose an appropriate response for the Mayor.
-
 ### Overall Assessment
 
-The story could be reframed as an opportunity to protect residents' legitimate economic opportunities while expanding meaningful residential access.
-Registration and enforcement provide potential mechanisms for pursuing these objectives, while the housing benefits of additional Council Tax remain uncertain.
-The available evidence supports the rationale for this reframing but does not establish actual improvements in social mobility or housing accessibility.
+The story can be reframed as a positive narrative but with important qualifications. The Mayor could shift the focus from who benefits from short-term letting to how London can protect residents' legitimate economic opportunities while returning homes to Londoners.
 
-### A. Social Mobility: Access to Economic Opportunities
+Registration could help achieve these objectives by supporting enforcement, whereas the benefits of the Council Tax surcharge remain uncertain. 
+This approach recognises the concerns raised by the opposition without endorsing every element of its proposal or defending the adviser's conduct.
 
-- **Market concentration:** 19.9% of active entire-home host accounts manage 61.7% of active entire-home listings, indicating substantial concentration among multi-listing operators.
+### A. Social Mobility: Protecting Economic Opportunities
 
-- **Distributional implications:** 55.4% of newly covered host accounts manage exactly two entire-home listings and hosts with ten or more listings account for 56.4% of the modeled Council Tax obligations. 
+**Positive opportunity:** Occasional home-sharing allows residents to earn supplementary income and manage rising living costs. Neither definition of Professional Landlords covers room lets or accounts managing a single entire-home listing, leaving room to protect genuine home-sharing while addressing commercial letting.
 
-- **Positive reframing:** Genuine Home-sharing can provide residents with supplementary income and financial stability. Distinguishing genuine home-sharing from commercial operations could protect residents' economic opportunities while addressing commercial concentration.
+**Distributional impacts:** Moving from the strict to the broad scenario, 55.4% of newly covered host accounts manage exactly two entire-home listings, neither of which exceeds the occupancy threshold. This highlights the importance of considering both portfolio size and letting intensity.
 
-But portfolio holdings are not a good measure of financial vulnerability․ Without other data on household income and wealth‚ it is not possible to use a person's income level as an indicator of social mobility․
+**Implications:** The social mobility argument needs to consider both residents who earn income from short-term letting and those who face barriers to accessing housing. Supplementary income may improve financial stability, but the available data do not establish household income, wealth or upward social mobility.
 
+### B. Housing Opportunity: Returning Homes to Londoners
 
-### B. Housing Opportunity: Residential Access
+**Positive opportunity:** The 8,700 qualifying entire-home listings under the strict scenario represent potential, rather than guaranteed, conversions to long-term letting. Around 46% are concentrated in Westminster, Kensington and Chelsea, and Camden, indicating geographically uneven opportunities for conversion.
 
-- **Potential housing supply:** The 8,700 high-use professional listings represent potential targets for examining residential conversion, rather than a forecast of additional housing supply.
+**Policy limitations:** As Q4 demonstrates, the Council Tax surcharge may offer limited financial incentives for operators to switch to long-term letting. Registration could support enforcement of existing planning regulations, although neither measure guarantees additional housing supply.
 
-- **Regulatory gaps:** Portfolio-based registration would exclude 3,993 single-entire-home host accounts estimated to exceed 90 occupied nights annually.
+**Implications:** Returning homes to Londoners requires more than an increase in long-term rental supply. Housing opportunities also depend on affordability relative to household income and accessibility to employment, education and public transport. These economic and spatial factors should therefore be considered to ensure that additional housing supply benefits those most in need of housing.
 
-- **Tax effectiveness:** In Westminster, an illustrative additional Council Tax charge of £525 represents approximately 1% of the median estimated annual revenue of a high-use professional listing (£51,709), suggesting limited incentives for residential conversion.
+### C. Political Credibility and Public Accountability
 
-The positive housing narrative should therefore focus on actual residential conversion, affordability and spatial accessibility, rather than regulatory coverage alone.
+A credible positive reframing requires a clear distinction between the wider policy opportunities identified in Q2–Q4 and the adviser's regulatory breach. The case raises concerns about regulatory fairness and public trust, which should be addressed independently of the potential benefits for social mobility and housing opportunity.
 
-### C. Implications for the Mayor's Response
-
-| Policy area | Proposed response |
-| --- | --- |
-| Professional landlord registration | Distinguish genuine home-sharing from commercial operations by considering portfolio size and operating intensity. |
-| Enforcement | Address high-use operators excluded from portfolio-based registration through existing planning regulations. |
-| Council Tax | Assess whether additional taxation would provide sufficient incentives for residential conversion. |
-| Public accountability | Apply consistent regulatory criteria to all operators, including the adviser. |
-
-
-### D. Political Credibility and Public Accountability
-
-Changing the professional landlord threshold from two to three entire-home listings could exclude the adviser from the proposed regulatory scope. Any threshold should therefore be supported by transparent, market-wide evidence rather than individual circumstances.
-
-The adviser's existing regulatory breach, as established in the scenario, must be addressed separately. A positive policy narrative should neither justify the breach nor remove individual accountability.
+**Key message:** The opportunity lies in protecting legitimate home-sharing and improving access to housing, rather than simply registering more operators or raising additional tax revenue. The strength of this narrative will depend on who benefits, what changes in the housing market and whether the rules are applied fairly.
 
 ---
 
