@@ -2,6 +2,12 @@
 
 **Target:** To assess whether the story surrounding the opposition's proposed professional landlord registration scheme and Council Tax increase can be reframed as an opportunity to improve social mobility and housing opportunities for Londoners, and to propose an appropriate response for the Mayor.
 
+### Overall Assessment
+
+The story could be reframed as an opportunity to protect residents' legitimate economic opportunities while expanding meaningful residential access.
+Registration and enforcement provide potential mechanisms for pursuing these objectives, while the housing benefits of additional Council Tax remain uncertain.
+The available evidence supports the rationale for this reframing but does not establish actual improvements in social mobility or housing accessibility.
+
 ### A. Social Mobility: Access to Economic Opportunities
 
 - **Market concentration:** 19.9% of active entire-home host accounts manage 61.7% of active entire-home listings, indicating substantial concentration among multi-listing operators.
@@ -38,9 +44,3 @@ The positive housing narrative should therefore focus on actual residential conv
 Changing the professional landlord threshold from two to three entire-home listings could exclude the adviser from the proposed regulatory scope. Any threshold should therefore be supported by transparent, market-wide evidence rather than individual circumstances.
 
 The adviser's existing regulatory breach, as established in the scenario, must be addressed separately. A positive policy narrative should neither justify the breach nor remove individual accountability.
-
-### Overall Assessment
-
-The story could be reframed as an opportunity to protect residents' legitimate economic opportunities while expanding meaningful residential access.
-Registration and enforcement provide potential mechanisms for pursuing these objectives, while the housing benefits of additional Council Tax remain uncertain.
-The available evidence supports the rationale for this reframing but does not establish actual improvements in social mobility or housing accessibility.
