@@ -8,7 +8,7 @@ To illustrate the financial impact, we assume an annual surcharge of 50% of each
 
 Figure 3 shows how the distribution of additional charges differs from that of newly covered accounts. Two-listing accounts would bear 14.3% (£2.56 million) of the additional charges. Accounts managing ten or more listings represent just 7.9% of newly covered accounts but would bear 56.4% (£10.05 million) of the additional charges. This calculation includes extra listings managed by accounts already covered under the strict scenario.
 
-![Two-listing accounts represent 55.4% of newly covered accounts, while accounts with ten or more listings account for 56.4% of additional charges.](./Q3_additional_charges_by_portfolio_50pct.png)
+![Two-listing accounts represent 55.4% of newly covered accounts, while accounts with ten or more listings account for 56.4% of additional charges.](https://github.com/kalh0805/Print-zhlfz-/blob/main/Q3_additional_charges_by_portfolio_50pct.png?raw=true)
 
 **Figure 3.** Distribution of additional host accounts and illustrative Council Tax charges by portfolio size under the broad scenario compared with the strict scenario.
 
