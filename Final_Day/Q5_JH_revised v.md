@@ -17,9 +17,7 @@ This approach recognises the concerns raised by the opposition without endorsing
 
 ### B. Housing Opportunity: Returning Homes to Londoners
 
-**Positive opportunity:** The 8,700 qualifying entire-home listings under the strict scenario provide a starting point for identifying potential conversions to long-term letting.
-
-Around 46% are concentrated in Westminster, Kensington and Chelsea, and Camden, indicating geographically uneven opportunities for conversion.
+**Positive opportunity:** The 8,700 qualifying entire-home listings under the strict scenario provide a starting point for identifying potential conversions to long-term letting. Around 46% are concentrated in Westminster, Kensington and Chelsea, and Camden, indicating geographically uneven opportunities for conversion.
 
 **Policy limitations:** As Q4 demonstrates, the Council Tax surcharge may offer limited financial incentives for operators to switch to long-term letting. Registration could support enforcement of existing planning regulations, although neither measure guarantees additional housing supply.
 
