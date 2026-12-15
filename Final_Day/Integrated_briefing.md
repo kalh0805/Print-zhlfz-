@@ -102,15 +102,15 @@ Returning homes to Londoners requires more than an increase in long-term rental 
 
 ## 6. What we recommend
 
-The Mayor should keep the opposition's aim but change its tool, through three linked actions.
+The Mayor should keep the opposition's aim but change its tool through three linked actions. 
 
-First, back registration. The national short-let register due in March 2027 (Clyde & Co, 2026) would give boroughs the data they currently lack to identify operators (Ferreri and Sanyal, 2018). London should prepare to use it for borough-level monitoring.
+First, back registration. The national short-let register due in March 2027 (Clyde & Co, 2026) would help boroughs identify operators (Ferreri and Sanyal, 2018) and support local monitoring.
 
-Second, fund boroughs to enforce the 90-night rule against commercial operators. Enforcement reaches business-rated lets that a surcharge would miss, and it can start where the problem is greatest: almost half of the 8,700 strict-definition listings are in Westminster, Kensington and Chelsea, and Camden.
+Second, fund boroughs to enforce the 90-night rule against commercial operators, including business-rated lets that a surcharge would miss. Prioritise Westminster, Kensington and Chelsea, and Camden, which contain almost half of strict-definition listings.
 
-Third, protect home-sharing. Room lets and single homes should stay outside any new charge, and if a charge is kept, it should use the strict definition, combining portfolio size with letting intensity (Section 3).
+Third, protect home-sharing. Room lets and single homes should remain outside any new charge. If retained, the surcharge should combine portfolio size with letting intensity (Section 3).
 
-Finally, the adviser's case should be handled separately from these policy choices. It raises concerns about fairness and public trust, which are best answered by applying the existing rules to the case openly, not by weighing it against the benefits for home-sharing and housing. The Mayor can then say the opposition named the right problem but chose the wrong tool.
+Finally, address the adviser's case separately by applying existing rules transparently to protect fairness and public trust.
 
 ## 7. Assumptions, data limits and ethics
 
