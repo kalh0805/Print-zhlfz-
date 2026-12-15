@@ -146,3 +146,9 @@ Ministry of Housing, Communities and Local Government (no date) *When is permiss
 Sardo, A. (2025) ‘Contract, property, and the market: regulating short-term rentals in comparative perspective’, *European Review of Contract Law*, 21(3), pp. 225–261. Available at: https://doi.org/10.1515/ercl-2025-2009.
 
 Shabrina, Z., Arcaute, E. and Batty, M. (2022) ‘Airbnb and its potential impact on the London housing market’, *Urban Studies*, 59(1), pp. 197–221. Available at: https://doi.org/10.1177/0042098020970865.
+
+Inside Airbnb (2026) London, England, United Kingdom: Detailed listings and review data, 17 September 2026 [Dataset]. Available at: https://insideairbnb.com/get-the-data/ (Accessed: 7 December 2026).
+
+Ministry of Housing, Communities and Local Government (2026a) Council Tax levels set by local authorities in England 2026 to 2027. 25 March. Available at: https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027 (Accessed: 7 December 2026).
+
+Ministry of Housing, Communities and Local Government (2026b) Council Taxbase 2026 in England. 18 November. Available at: https://www.gov.uk/government/statistics/council-taxbase-2026-in-england (Accessed: 7 December 2026).
