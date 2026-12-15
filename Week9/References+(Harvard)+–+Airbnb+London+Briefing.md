@@ -10,7 +10,7 @@ Ferreri, M. and Sanyal, R. (2018) 'Platform economies and urban planning: Airbnb
 
 HM Revenue & Customs (2026) *Apply for business rates for a self-catering property in England*. Available at: https://www.gov.uk/guidance/apply-for-business-rates-for-a-self-catering-property-in-england (Accessed: 8 December 2026).
 
-Inside Airbnb (2026) *London, England, United Kingdom: detailed listings data, 17 September 2026* [Dataset]. Available at: https://insideairbnb.com/get-the-data/ (Accessed: 7 December 2026).
+Inside Airbnb (2026) *London, England, United Kingdom: detailed listings data, 17 September 2026* [Dataset]. Available at: [https://orca.casa.ucl.ac.uk/~jreades/data/20260917-London-listings.csv.gz (Accessed: 8 December 2026)].
 
 Kim, Y.R. and Yeon, J. (2025) 'Do short-term rental platforms affect housing markets? Evidence from Airbnb in London', *Tourism Management*, 111, 105204. Available at: https://doi.org/10.1016/j.tourman.2025.105204.
 
