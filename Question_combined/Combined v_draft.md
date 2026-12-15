@@ -30,53 +30,25 @@ Adding the 90-night condition reduces the number of qualifying accounts by 44.7%
 ---
 
 ## Q3: How many properties would be affected by the opposition’s proposal?
+The opposition’s proposal could cover 8,700 to 28,845 of London’s 46,776 active entire-home Airbnb listings, depending on how it defines professional letting. Under Q2’s broad definition, all listings managed by accounts with at least two active entire-home listings qualify (61.7%). The strict scenario covers only those listings within these portfolios with estimated occupancy above 90 nights in the preceding 365 days (18.6%). These figures count listing records. The number of distinct properties liable for Council Tax remains uncertain.
 
-### Main findings
+Moving from the strict to the broad scenario would bring an additional 20,145 listings and 1,989 host accounts into scope. Of these newly covered accounts, 1,102 (55.4%) manage exactly two listings, neither of which exceeds the occupancy threshold. Among the 1,912 accounts managing exactly two listings, the strict scenario covers 810 (42.4%), while the broad scenario brings all 1,912 accounts into scope. These smaller operators could face registration costs even when they let both homes infrequently. Some may be ordinary owners supplementing their income, although Airbnb records cannot establish ownership, income or professional status.
 
-Using the 46,776 retained entire-home listings consistent with Q1 and Q2, two alternative policy scenarios are examined.
+To illustrate the financial impact, we assume an annual surcharge of 50% of each local authority’s Band D Council Tax rate for 2026–27 (MHCLG, 2026a). This gives an estimated annual charge of £7.59 million under the strict scenario and £25.42 million under the broad scenario, a difference of £17.83 million.
 
-- Strict scenario: 8,700 listings (18.60%) across 2,464 host accounts.
-- Broad scenario: 28,845 listings (61.67%) across 4,453 host accounts.
+Figure 3 shows how the distribution of additional charges differs from that of newly covered accounts. Two-listing accounts would bear 14.3% (£2.56 million) of the additional charges. Accounts managing ten or more listings represent just 7.9% of newly covered accounts but would bear 56.4% (£10.05 million) of the additional charges. This calculation includes extra listings managed by accounts already covered under the strict scenario.
 
-Moving from the Strict to the Broad scenario would bring an additional 20,145 listing records and 1,989 host accounts within the scope of the proposed policy.
+![Two-listing accounts represent 55.4% of newly covered accounts, while accounts with ten or more listings account for 56.4% of additional charges.](./Q3_additional_charges_by_portfolio_50pct.png)
 
-| Indicator | Strict | Broad |
-|---|---:|---:|
-| Host accounts | 2,464 | 4,453 |
-| Entire-home listings | 8,700 | 28,845 |
-| Listing coverage | 18.60% | 61.67% |
-| Illustrative annual charges | £7.59m | £25.42m |
+**Figure 3.** Distribution of additional host accounts and illustrative Council Tax charges by portfolio size under the broad scenario compared with the strict scenario.
 
+*Sources — Inside Airbnb (2026) and MHCLG (2026a). Authors’ calculations.*
 
-### Potential impact on smaller operators
+The estimates assume that each listing represents a separately taxable Band D dwelling for a full year. Actual bills would depend on the property’s tax band, exemptions and any existing second-home premium (MHCLG, 2026b). We cannot identify which listings already attract a premium or predict how much revenue councils would collect.
 
-Among the additional host accounts covered by the Broad scenario, 1,102 have exactly two entire-home listings, representing 55.40% of all additional accounts.
+The occupancy threshold also matters. Raising it from 60 to 120 nights reduces strict coverage by 40%, from 10,989 to 6,584 listings. Across four samples using different availability and review criteria, broad coverage consistently exceeds strict coverage by 33 to 44 percentage points.
 
-This suggests that a policy based solely on portfolio size could extend registration requirements to a substantial number of smaller operators with relatively limited estimated rental activity.
-
-### Illustrative financial impact
-
-Assuming an additional Council Tax charge equivalent to 50% of the local Band D rate, the estimated annual financial exposure is:
-
-- Strict scenario: £7.59 million.
-- Broad scenario: £25.42 million.
-- Additional financial exposure: £17.83 million.
-
-Accounts with exactly two listings account for 14.34% of the additional charges, while accounts with ten or more listings account for 56.38%.
-
-### Policy implications
-
-A broader definition would substantially increase policy coverage. However, smaller operators represent the majority of newly covered host accounts, while larger operators account for the majority of additional financial exposure.
-
-The Mayor could consider combining portfolio size with rental intensity to improve policy targeting and reduce the risk of imposing disproportionate administrative burdens on smaller
-operators.
-
-### Limitations
-
-Airbnb host accounts cannot be directly equated with individual property owners, and listing records may not represent unique dwellings. Portfolio size and estimated occupancy are proxies
-for professional activity.
-
-The financial estimates assume one taxable dwelling per listing and use local Band D rates as a benchmark. Actual tax liabilities, existing premiums, exemptions and behavioural responses cannot be established from the available data.
+The Mayor could combine portfolio size with letting intensity to focus the surcharge on frequently let properties. This would limit the risk of imposing additional costs on occasional operators while retaining a way to identify intensive letting within larger portfolios.
 
 ---
 
