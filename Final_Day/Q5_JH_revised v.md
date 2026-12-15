@@ -22,5 +22,3 @@ This approach recognises the concerns raised by the opposition without endorsing
 **Policy limitations:** As Q4 demonstrates, the Council Tax surcharge may offer limited financial incentives for operators to switch to long-term letting. Registration could support enforcement of existing planning regulations, although neither measure guarantees additional housing supply.
 
 **Implications:** Returning homes to Londoners requires more than an increase in long-term rental supply. Housing opportunities also depend on affordability and access to essential public services and opportunities. These economic and spatial factors should therefore be considered to ensure that additional housing supply benefits those most in need of housing.
-
-**Key message:** The success of this reframing should be assessed not by the number of operators registered or additional revenue raised, but by whether regulation protects legitimate home-sharing and expands meaningful housing opportunities for Londoners.
