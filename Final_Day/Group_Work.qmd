@@ -1,0 +1,723 @@
+---
+date: last-modified
+bibliography: References1.bib
+lang: en-GB
+nocite: |
+  @housingfraud2013
+csl: harvard-cite-them-right.csl
+title: 'Airbnb in London: a policy briefing for the Mayor'
+execute:
+  echo: false
+  freeze: true
+format:
+  html:
+    code-copy: true
+    code-link: true
+    toc: true
+    toc-title: On this page
+    toc-depth: 2
+    toc_float:
+      collapsed: false
+      smooth_scroll: true
+  pdf:
+    include-in-header:
+      text: |
+        \addtokomafont{disposition}{\rmfamily}
+    mainfont: Spectral
+    sansfont: "Roboto Flex"
+    monofont: "Liberation Mono"
+    papersize: a4
+    geometry:
+      - top=25mm
+      - left=40mm
+      - right=30mm
+      - bottom=25mm
+      - heightrounded
+    toc: false
+    number-sections: false
+    colorlinks: true
+    highlight-style: github
+jupyter:
+  jupytext:
+    text_representation:
+      extension: .qmd
+      format_name: quarto
+      format_version: '1.0'
+      jupytext_version: 1.15.2
+  kernelspec:
+    display_name: Python 3 (ipykernel)
+    language: python
+    name: python3
+---
+
+## Declaration of Authorship {.unnumbered .unlisted}
+
+We, [Print-zhlfz], pledge our honour that the work presented in this assessment is our own. Where information has been derived from other sources, we confirm that this has been indicated in the work. Where a Large Language Model such as ChatGPT has been used we confirm that we have made its contribution to the final submission clear.
+
+Date: 2026/12/15
+
+Student Numbers: 26156430, 26223424, 26195676, 21142900, 26259448
+
+{{< pagebreak >}}
+
+```{python}
+#| label: setup
+# =================================================================
+# Setup: packages, colours and the bibliography.
+# Markers receive only this QMD, so everything it needs is created
+# or downloaded here.
+# =================================================================
+try:
+    import geopandas as gpd
+except ImportError:
+    ! pip install geopandas pyogrio
+    import geopandas as gpd
+
+try:
+    import odf  # not needed now, kept for reading MHCLG .ods tables
+except ImportError:
+    pass
+
+import os
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+from matplotlib.colors import LinearSegmentedColormap
+
+# Shared colour order for every exhibit
+BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
+
+# -----------------------------------------------------------------
+# Bibliography (References1.bib). Written by code because markers
+# render in a clean folder with no .bib file of ours. Quarto runs
+# all code before it resolves citations, so this file is ready in
+# time. To add a reference, add an entry here.
+# -----------------------------------------------------------------
+BIB = r"""
+@misc{clyde2026,
+  author = {{Clyde \& Co}},
+  year = {2026},
+  title = {{England's short-let registration scheme: what the March 2027 launch means for serviced apartment providers}},
+  url = {https://www.clydeco.com/en/insights/2026/10/england-s-short-let-registration-scheme-what-the-m},
+  urldate = {2026-12-15}
+}
+
+@techreport{cosh2020,
+  author = {Cosh, G.},
+  year = {2020},
+  title = {{Short-term and holiday letting in London}},
+  institution = {Greater London Authority},
+  address = {London},
+  type = {Housing Research Note},
+  number = {2020/04},
+  url = {https://www.london.gov.uk/sites/default/files/housing_research_note_4-_short-term_and_holiday_letting_in_london.pdf},
+  urldate = {2026-12-07}
+}
+
+@article{duso2024,
+  author = {Duso, Tomaso and Michelsen, Claus and Schaefer, Maximilian and Tran, Kevin Ducbao},
+  year = {2024},
+  title = {{Airbnb and rental markets: evidence from Berlin}},
+  journal = {Regional Science and Urban Economics},
+  volume = {106},
+  pages = {104007},
+  doi = {10.1016/j.regsciurbeco.2024.104007}
+}
+
+@article{ferreri2018,
+  author = {Ferreri, M. and Sanyal, R.},
+  year = {2018},
+  title = {{Platform economies and urban planning: Airbnb and regulated deregulation in London}},
+  journal = {Urban Studies},
+  volume = {55},
+  number = {15},
+  pages = {3353--3368},
+  doi = {10.1177/0042098017751982}
+}
+
+@misc{hmrc2026,
+  author = {{HM Revenue \& Customs}},
+  year = {2026},
+  title = {{Apply for business rates for a self-catering property in England}},
+  url = {https://www.gov.uk/guidance/apply-for-business-rates-for-a-self-catering-property-in-england},
+  urldate = {2026-12-08}
+}
+
+@misc{insideairbnb,
+  author = {{Inside Airbnb}},
+  year = {2026},
+  title = {{London, England, United Kingdom: detailed listings data, 17 September 2026}},
+  note = {Dataset},
+  url = {https://orca.casa.ucl.ac.uk/~jreades/data/20260917-London-listings.csv.gz},
+  urldate = {2026-12-08}
+}
+
+@article{kim2025,
+  author = {Kim, Y.R. and Yeon, J.},
+  year = {2025},
+  title = {{Do short-term rental platforms affect housing markets? Evidence from Airbnb in London}},
+  journal = {Tourism Management},
+  volume = {111},
+  pages = {105204},
+  doi = {10.1016/j.tourman.2025.105204}
+}
+
+@article{kirchner2024,
+  author = {Kirchner, S. and Pohl, S.C.},
+  year = {2024},
+  title = {{Selling out the city? Airbnb's amateur and professional listings across cities, time, and hotspots}},
+  journal = {Berliner Journal für Soziologie},
+  volume = {34},
+  number = {4},
+  pages = {581--609},
+  doi = {10.1007/s11609-024-00542-3}
+}
+
+@misc{londoncouncils2024,
+  author = {{London Councils}},
+  year = {2024},
+  title = {{Boroughs share short-term let concerns}},
+  url = {https://www.londoncouncils.gov.uk/news-and-press-releases/2024/boroughs-share-short-term-let-concerns},
+  urldate = {2026-12-14}
+}
+
+@misc{q3levels,
+  author = {{Ministry of Housing, Communities and Local Government}},
+  year = {2026},
+  title = {{Council Tax levels set by local authorities in England 2026 to 2027}},
+  url = {https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027},
+  urldate = {2026-12-08}
+}
+
+@misc{q3base,
+  author = {{Ministry of Housing, Communities and Local Government}},
+  year = {2026},
+  title = {{Council Taxbase 2026 in England}},
+  url = {https://www.gov.uk/government/statistics/council-taxbase-2026-in-england},
+  urldate = {2026-12-08}
+}
+
+@misc{dwelling125,
+  author = {{Ministry of Housing, Communities and Local Government}},
+  year = {2026},
+  title = {{Live tables on dwelling stock (including vacants): Table 125}},
+  url = {https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants},
+  urldate = {2026-12-08}
+}
+
+@misc{premiums,
+  author = {{Ministry of Housing, Communities and Local Government}},
+  year = {2024},
+  title = {{Guidance on the implementation of the council tax premiums on long-term empty homes and second homes}},
+  url = {https://www.gov.uk/government/publications/long-term-empty-homes-and-second-homes-council-tax-premiums-and-exceptions/guidance-on-the-implementation-of-the-council-tax-premiums-on-long-term-empty-homes-and-second-homes},
+  urldate = {2026-12-07}
+}
+
+@misc{permission,
+  author = {{Ministry of Housing, Communities and Local Government}},
+  title = {{When is permission required?}},
+  url = {https://www.gov.uk/guidance/when-is-permission-required},
+  urldate = {2026-12-08}
+}
+
+@legislation{housingfraud2013,
+  year = {2013},
+  title = {{Prevention of Social Housing Fraud Act}},
+  number = {c. 3},
+  url = {https://www.legislation.gov.uk/ukpga/2013/3},
+  urldate = {2026-12-08}
+}
+
+@article{shabrina2022,
+  author = {Shabrina, Z. and Arcaute, E. and Batty, M.},
+  year = {2022},
+  title = {{Airbnb and its potential impact on the London housing market}},
+  journal = {Urban Studies},
+  volume = {59},
+  number = {1},
+  pages = {197--221},
+  doi = {10.1177/0042098020970865}
+}
+"""
+with open("References1.bib", "w", encoding="utf-8") as f:
+    f.write(BIB)
+```
+
+```{python}
+#| label: data-download
+# =================================================================
+# Data. All input files are attached to the group's public GitHub
+# release and cached in data/ with relative paths.
+# =================================================================
+DATA_DIR = "data"
+os.makedirs(DATA_DIR, exist_ok=True)
+
+RELEASE = "https://github.com/kalh0805/Print-zhlfz-/releases/download/Data_proposal"
+
+def cache(fname):
+    """Download `fname` from the release into data/ once; return its path."""
+    path = os.path.join(DATA_DIR, fname)
+    if not os.path.exists(path):
+        import urllib.request
+        urllib.request.urlretrieve(f"{RELEASE}/{fname}", path)
+    return path
+
+# Inside Airbnb London listings, 17 September 2026 (only the columns used)
+cols = ["id", "host_id", "room_type", "neighbourhood_cleansed",
+        "availability_365", "estimated_occupancy_l365d",
+        "estimated_revenue_l365d", "last_review"]
+df = pd.read_csv(cache("20260917-listings.csv"), usecols=cols, low_memory=False)
+
+# London borough boundaries (EPSG:27700)
+boroughs_geo = gpd.read_file(cache("London_Boroughs.gpkg"))
+
+# Dwelling stock by borough, MHCLG Live Table 125 (March 2025);
+# only the dwellings column of this file is used
+dwellings = pd.read_csv(cache("Q1_entire_home_per_1000_dwellings.csv"))[["NAME", "dwellings_2025"]]
+
+# Band D Council Tax 2026/27 by borough, extracted from MHCLG
+# 'Council Tax levels set by local authorities', Table 9
+band_d = pd.read_csv(cache("Q3_band_d_council_tax_2026_27.csv"))[["Authority", "Band D"]]
+
+# Second-homes premium by borough, extracted from MHCLG
+# 'Council Taxbase 2026', Second Homes Data (Tables 6.06-6.11)
+premium = pd.read_csv(cache("Q3_second_home_premium_2026.csv"))
+```
+
+```{python}
+#| label: q1-active-listings
+# =================================================================
+# Section 2.1. Active listings.
+# A listing is inactive if it has no availability in the next 365
+# days AND no review since 1 January 2026 (zero availability alone
+# may mean the calendar is fully booked or closed).
+# `last_review` is each listing's latest review date, so this is
+# the same test as searching the reviews file; we checked that both
+# give 67,892 active listings with no mismatches.
+# =================================================================
+df["last_review"] = pd.to_datetime(df["last_review"], errors="coerce")
+reviewed_2026 = df["last_review"] >= "2026-01-01"
+
+zero_availability = df["availability_365"] == 0
+non_active = zero_availability & ~reviewed_2026
+
+df_active = df[~non_active].copy()
+df_entire = df_active[df_active["room_type"] == "Entire home/apt"].copy()
+```
+
+```{python}
+#| label: q2-definitions
+# =================================================================
+# Section 2.2. Professional Landlord definitions (host accounts).
+# Broad:  >= 2 active entire-home listings.
+# Strict: broad AND estimated occupancy > 90 nights in the last
+#         365 days (only listings above 90 nights are counted).
+# =================================================================
+host_counts = df_entire.groupby("host_id")["id"].nunique()
+df_entire["portfolio_size"] = df_entire["host_id"].map(host_counts)
+df_entire["over_90"] = df_entire["estimated_occupancy_l365d"] > 90
+
+df_multi = df_entire[df_entire["portfolio_size"] >= 2].copy()       # broad
+df_multi_90 = df_multi[df_multi["over_90"]].copy()                  # strict
+
+# Listings by borough under each definition
+borough_comparison = (
+    pd.DataFrame({
+        "Broad":  df_multi.groupby("neighbourhood_cleansed")["id"].nunique(),
+        "Strict": df_multi_90.groupby("neighbourhood_cleansed")["id"].nunique(),
+    })
+    .reindex(sorted(df_entire["neighbourhood_cleansed"].unique()))
+    .fillna(0).astype(int)
+)
+```
+
+```{python}
+#| label: q3-coverage
+# =================================================================
+# Section 3. Coverage and illustrative costs of the proposal.
+# =================================================================
+# Portfolio-size groups
+size_labels = ["1", "2", "3–4", "5–9", "10+"]
+size_bins = [0, 1, 2, 4, 9, np.inf]
+df_entire["size_group"] = pd.cut(df_entire["portfolio_size"], bins=size_bins, labels=size_labels)
+df_multi["size_group"] = df_entire.loc[df_multi.index, "size_group"]
+df_multi_90["size_group"] = df_entire.loc[df_multi_90.index, "size_group"]
+
+coverage = pd.DataFrame({
+    "all_hosts":    df_entire.groupby("size_group", observed=False)["host_id"].nunique(),
+    "strict_hosts": df_multi_90.groupby("size_group", observed=False)["host_id"].nunique(),
+    "broad_hosts":  df_multi.groupby("size_group", observed=False)["host_id"].nunique(),
+}).reindex(size_labels).fillna(0).astype(int)
+coverage["additional_hosts"] = coverage["broad_hosts"] - coverage["strict_hosts"]
+
+# Illustrative surcharge: 50% of each borough's Band D, per listing,
+# assuming each listing is one separately taxable Band D dwelling
+surcharge = df_entire["neighbourhood_cleansed"].map(band_d.set_index("Authority")["Band D"]) * 0.5
+df_entire["surcharge"] = surcharge
+df_multi["surcharge"] = surcharge.loc[df_multi.index]
+df_multi_90["surcharge"] = surcharge.loc[df_multi_90.index]
+
+strict_total = df_multi_90["surcharge"].sum()
+broad_total = df_multi["surcharge"].sum()
+
+cost = pd.DataFrame({
+    "strict": df_multi_90.groupby("size_group", observed=False)["surcharge"].sum(),
+    "broad":  df_multi.groupby("size_group", observed=False)["surcharge"].sum(),
+}).reindex(size_labels).fillna(0)
+cost["additional"] = cost["broad"] - cost["strict"]
+cost["additional_share"] = cost["additional"] / cost["additional"].sum()
+coverage["additional_host_share"] = coverage["additional_hosts"] / coverage["additional_hosts"].sum()
+
+# Sensitivity 1: occupancy threshold (strict listings above 60/90/120 nights)
+threshold_listings = {t: int((df_multi["estimated_occupancy_l365d"] > t).sum()) for t in (60, 90, 120)}
+
+# Sensitivity 2: four samples with different activity filters
+def coverage_gap(sample):
+    """Broad minus strict coverage (percentage points) within a sample."""
+    counts = sample.groupby("host_id")["id"].transform("nunique")
+    broad = sample[counts >= 2]
+    strict = broad[broad["estimated_occupancy_l365d"] > 90]
+    return (len(broad) - len(strict)) / len(sample) * 100
+
+sample_a = df[df["room_type"] == "Entire home/apt"]          # all entire homes
+sample_b = df_entire                                         # main sample
+sample_c = sample_a[sample_a["availability_365"] > 0]        # positive availability
+sample_d = sample_c[reviewed_2026.loc[sample_c.index]]       # availability and 2026 review
+gaps = [coverage_gap(s) for s in (sample_a, sample_b, sample_c, sample_d)]
+```
+
+```{python}
+#| label: q4-impacts
+# =================================================================
+# Section 4. Who would gain and who would pay.
+# =================================================================
+hosts = df_entire.groupby("host_id").agg(homes=("id", "nunique"), over_90=("over_90", "sum"))
+strict_hosts = hosts[(hosts["homes"] >= 2) & (hosts["over_90"] >= 1)]
+broad_hosts = hosts[hosts["homes"] >= 2]
+added_hosts = broad_hosts.loc[broad_hosts.index.difference(strict_hosts.index)]
+single_hosts = hosts[hosts["homes"] == 1]
+
+big_ids = strict_hosts[strict_hosts["homes"] >= 10].index
+
+# Surcharge against estimated income in Westminster
+half_band_d_wm = band_d.set_index("Authority").loc["Westminster", "Band D"] * 0.5
+income_wm = df_multi_90.loc[df_multi_90["neighbourhood_cleansed"] == "Westminster",
+                            "estimated_revenue_l365d"].median()
+
+# Borough table: dwellings, Band D and strict listings per 1,000 dwellings
+boroughs = dwellings.merge(band_d, left_on="NAME", right_on="Authority",
+                           how="left", validate="one_to_one").drop(columns="Authority")
+boroughs["strict_listings"] = boroughs["NAME"].map(
+    df_multi_90.groupby("neighbourhood_cleansed")["id"].nunique()).fillna(0).astype(int)
+boroughs["strict_per_1000"] = boroughs["strict_listings"] / boroughs["dwellings_2025"] * 1000
+b = boroughs.set_index("NAME")
+
+# Business-rates screening proxy (HMRC): available 140+ days and let 70+ nights
+br_proxy = (df_multi_90["availability_365"] >= 140) & (df_multi_90["estimated_occupancy_l365d"] >= 70)
+
+# Rank correlation between Band D and short-let density
+rho = boroughs[["Band D", "strict_per_1000"]].corr(method="spearman").iloc[0, 1]
+lowest = boroughs.loc[boroughs["Band D"].idxmin()]
+highest = boroughs.loc[boroughs["Band D"].idxmax()]
+
+# Authorities charging the full 100% premium on every second home charged
+n_premium_100 = int(((premium["premium_applied"] == "Yes")
+                     & (premium["homes_at_100pct_premium"] == premium["homes_charged_premium"])).sum())
+```
+
+```{python}
+#| label: inline-numbers
+# =================================================================
+# Every number printed in the text, as strings for `{python} name`.
+# =================================================================
+def n(x):        return f"{int(round(x)):,}"
+def p(x, d=0):   return f"{x * 100:.{d}f}%"
+def m(x, d=1):   return f"{x / 1e6:.{d}f}"
+
+N_entire = len(df_entire)
+
+# Section 2
+n_total           = n(len(df))
+n_active          = n(len(df_active))
+pct_inactive      = p(non_active.mean())
+n_entire          = n(N_entire)
+pct_entire        = p(N_entire / len(df_active))
+n_entire_hosts    = n(df_entire["host_id"].nunique())
+n_broad_hosts     = n(df_multi["host_id"].nunique())
+n_strict_hosts    = n(df_multi_90["host_id"].nunique())
+pct_broad_hosts   = p(df_multi["host_id"].nunique() / df_entire["host_id"].nunique())
+pct_strict_hosts  = p(df_multi_90["host_id"].nunique() / df_entire["host_id"].nunique())
+n_broad_listings  = n(len(df_multi))
+n_strict_listings = n(len(df_multi_90))
+pct_broad_listings  = p(len(df_multi) / N_entire)
+pct_strict_listings = p(len(df_multi_90) / N_entire)
+pct_strict_of_broad = p(len(df_multi_90) / len(df_multi))
+
+central3 = ["Westminster", "Kensington and Chelsea", "Camden"]
+pct_central3_broad  = p(borough_comparison.loc[central3, "Broad"].sum() / borough_comparison["Broad"].sum())
+pct_central3_strict = p(borough_comparison.loc[central3, "Strict"].sum() / borough_comparison["Strict"].sum())
+n_westminster_broad = n(borough_comparison.loc["Westminster", "Broad"])
+pct_host_reduction  = p(1 - df_multi_90["host_id"].nunique() / df_multi["host_id"].nunique(), 1)
+
+# Section 3
+pct_strict_listings_1 = p(len(df_multi_90) / N_entire, 1)
+pct_broad_listings_1  = p(len(df_multi) / N_entire, 1)
+n_add_listings  = n(len(df_multi) - len(df_multi_90))
+n_add_hosts     = n(coverage["additional_hosts"].sum())
+n_add_two       = n(coverage.loc["2", "additional_hosts"])
+pct_add_two     = p(coverage.loc["2", "additional_host_share"], 1)
+n_two_all       = n(coverage.loc["2", "all_hosts"])
+n_two_strict    = n(coverage.loc["2", "strict_hosts"])
+pct_two_strict  = p(coverage.loc["2", "strict_hosts"] / coverage.loc["2", "all_hosts"], 1)
+strict_total_m2 = m(strict_total, 2)
+broad_total_m2  = m(broad_total, 2)
+diff_total_m2   = m(broad_total - strict_total, 2)
+pct_cost_two    = p(cost.loc["2", "additional_share"], 1)
+cost_two_m2     = m(cost.loc["2", "additional"], 2)
+pct_add_10      = p(coverage.loc["10+", "additional_host_share"], 1)
+pct_cost_10     = p(cost.loc["10+", "additional_share"], 1)
+cost_10_m2      = m(cost.loc["10+", "additional"], 2)
+n_thr_60        = n(threshold_listings[60])
+n_thr_120       = n(threshold_listings[120])
+pct_thr_cut     = p(1 - threshold_listings[120] / threshold_listings[60])
+gap_min         = f"{min(gaps):.0f}"
+gap_max         = f"{max(gaps):.0f}"
+
+# Section 4 (and Summary)
+strict_total_m1 = m(strict_total)
+broad_total_m1  = m(broad_total)
+n_big           = n(len(big_ids))
+pct_big         = p(df_multi_90["host_id"].isin(big_ids).mean())
+n_premium       = n(n_premium_100)
+n_two_strict_h  = n((strict_hosts["homes"] == 2).sum())
+half_bd_wm      = f"£{half_band_d_wm:,.0f}"
+inc_wm          = f"£{income_wm:,.0f}"
+pct_sur_inc     = p(half_band_d_wm / income_wm)
+per1000_all     = f"{len(df_multi_90) / boroughs['dwellings_2025'].sum() * 1000:.0f}"
+n_single        = n(len(single_hosts))
+n_single_90     = n((single_hosts["over_90"] >= 1).sum())
+pct_added_two   = p((added_hosts["homes"] == 2).mean())
+per1000_wm      = f"{b.loc['Westminster', 'strict_per_1000']:.0f}"
+per1000_hv      = f"{b.loc['Havering', 'strict_per_1000']:.1f}"
+pct_br          = p(br_proxy.mean())
+bd_low_name, bd_low   = lowest["NAME"], f"£{lowest['Band D']:,.0f}"
+bd_high_name, bd_high = highest["NAME"], f"£{highest['Band D']:,.0f}"
+rho_txt         = f"{rho:.2f}".replace("-", "−")
+```
+
+## 1. Summary for the Mayor
+
+We find grounds for concern about how London's short lets are regulated, but insufficient evidence that Airbnb is out of control. Of `{python} n_entire` active entire-home listings, `{python} pct_broad_listings` are run by multi-listing accounts, and `{python} n_strict_listings` of these are estimated to exceed 90 nights a year.
+
+London has `{python} n_strict_hosts` to `{python} n_broad_hosts` Professional Landlords, depending on whether the 90-night condition is applied. The proposal would cover `{python} n_strict_listings` to `{python} n_broad_listings` listings and, at half of Band D, raise an illustrative £`{python} strict_total_m1`–`{python} broad_total_m1` million a year.
+
+The proposal targets the right hosts, but its tax is a weak tool: it duplicates the existing 100% second-homes premium, is too small to change letting decisions, may miss business-rated lets and falls lightest where short lets cluster. A positive story is possible only in part: home-sharing can be protected, but returning homes depends on enforcement. We recommend keeping the aim but changing the tool.
+
+## 2. London's short-let market: how big, how commercial?
+
+### 2.1 Is Airbnb 'out of control' in London?
+
+London has a large Airbnb market, but not all listings are active. @insideairbnb recorded `{python} n_total` listings in September 2026. We treat a listing as inactive if it has no availability over the next 365 days and no reviews since 1 January 2026, since unavailable dates alone may reflect bookings or a closed calendar. This leaves `{python} n_active` active listings, excluding `{python} pct_inactive`.
+
+Of these, `{python} n_entire` (`{python} pct_entire`) are entire homes, the type most relevant to short-let rules and housing-market impacts [@kim2025]. Around `{python} pct_broad_listings` are managed by Professional Landlords under our broad definition (Section 2.2), so Airbnb in London goes well beyond occasional home-sharing, as @ferreri2018 found earlier. Listings are concentrated in central London (@fig-map), where regulatory attention may be most needed.
+
+```{python}
+#| label: fig-map
+#| fig-cap: "Active entire-home listings by borough, September 2026. Source: @insideairbnb."
+london_entire = boroughs_geo.merge(
+    df_entire.groupby("neighbourhood_cleansed")["id"].nunique().rename("Active Entire Listings"),
+    left_on="name", right_index=True, how="left", validate="one_to_one",
+)
+
+blue_cmap = LinearSegmentedColormap.from_list("custom_blues", plt.cm.Blues(np.linspace(0.2, 1, 256)))
+
+fig, ax = plt.subplots(figsize=(8, 6))
+london_entire.plot(column="Active Entire Listings", cmap=blue_cmap,
+                   edgecolor="black", linewidth=0.4, legend=True,
+                   legend_kwds={"label": "Number of active entire-home listings", "shrink": 0.7},
+                   ax=ax)
+
+# Label the five boroughs with the most listings
+offsets = {"Westminster": (0, -45), "Kensington and Chelsea": (-75, -25),
+           "Camden": (-40, 45), "Hackney": (75, 35), "Tower Hamlets": (75, -25)}
+for _, row in london_entire.nlargest(5, "Active Entire Listings").iterrows():
+    pt = row.geometry.representative_point()
+    ax.annotate(row["name"], xy=(pt.x, pt.y), xytext=offsets.get(row["name"], (0, 0)),
+                textcoords="offset points", ha="center", va="center", fontsize=8,
+                bbox=dict(facecolor="white", edgecolor="none", alpha=0.85, pad=2),
+                arrowprops=dict(arrowstyle="-", color="grey", linewidth=0.6))
+ax.set_axis_off()
+plt.tight_layout()
+plt.show()
+```
+
+Market size says little about whether the rules work. Letting an entire home for more than 90 nights a calendar year generally requires planning permission, but @londoncouncils2024 reports difficulties in identifying operators and gathering evidence, and it is unclear how much has changed since.
+
+Of the `{python} n_broad_listings` broad-definition listings, `{python} n_strict_listings` (`{python} pct_strict_of_broad`) have estimated occupancy above 90 nights over the past 365 days. This indicates higher-intensity letting, not a confirmed breach: estimated occupancy differs from calendar-year lettings, and some properties may have planning permission.
+
+These findings raise concerns about regulation, but not enough evidence to conclude that the market is out of control.
+
+### 2.2 How many Professional Landlords are there?
+
+Airbnb records host accounts, not property ownership, so identifying Professional Landlords requires an assumption: managing several entire-home listings is more likely to be commercial than occasional home-sharing, as previous research using different thresholds suggests [@cosh2020; @kirchner2024; @shabrina2022]. Our broad definition covers accounts managing at least two active entire-home listings; the strict definition also requires at least one listing with estimated occupancy above 90 nights in the previous 365 days. Listings run through a qualifying agency account count as commercial, even if each owner has only one property.
+
+Commercial letting is concentrated. Of `{python} n_entire_hosts` accounts with active entire-home listings, `{python} n_broad_hosts` (`{python} pct_broad_hosts`) meet the broad definition and manage `{python} n_broad_listings` of the `{python} n_entire` listings (`{python} pct_broad_listings`) (@tbl-summary). The strict definition identifies `{python} n_strict_hosts` accounts (`{python} pct_strict_hosts`) and `{python} n_strict_listings` listings (`{python} pct_strict_listings`), counting only listings above the occupancy threshold rather than whole portfolios.
+
+```{python}
+#| label: tbl-summary
+#| tbl-cap: "Airbnb listings and Professional Landlords, September 2026. Source: @insideairbnb."
+#| output: asis
+rows = [
+    ("Total Airbnb listings",           df),
+    ("Non-active listings",             df[non_active]),
+    ("Active listings",                 df_active),
+    ("Active entire-home listings",     df_entire),
+    ("Professional: broad definition",  df_multi),
+    ("Professional: strict definition", df_multi_90),
+]
+# Written as Markdown so it renders as a native table in the PDF
+print("| Category | Host accounts | Listings |")
+print("|:--|--:|--:|")
+for label, d in rows:
+    print(f"| {label} | {d['host_id'].nunique():,} | {d['id'].nunique():,} |")
+```
+
+Westminster, Kensington and Chelsea, and Camden hold about `{python} pct_central3_broad` of broad-definition and `{python} pct_central3_strict` of strict-definition listings (@fig-borough). Westminster alone has `{python} n_westminster_broad` broad-definition listings, so monitoring demands will differ across boroughs.
+
+```{python}
+#| label: fig-borough
+#| fig-cap: "Professional Landlord listings by borough, broad and strict definitions. Source: @insideairbnb."
+bc = borough_comparison.sort_values("Broad")
+
+fig, ax = plt.subplots(figsize=(6.5, 6))
+ax.barh(bc.index, bc["Broad"], color=BLUE, height=0.75, label="Broad definition (≥2 entire-home listings)")
+ax.barh(bc.index, bc["Strict"], color=ORANGE, height=0.40, label="Strict definition (≥2 listings and >90 nights)")
+ax.set_xlabel("Number of listings")
+ax.tick_params(axis="y", labelsize=8)
+ax.legend(loc="lower right", fontsize=8)
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_axisbelow(True)
+ax.grid(axis="x", alpha=0.2)
+plt.tight_layout()
+plt.show()
+```
+
+Adding the 90-night condition cuts qualifying accounts by `{python} pct_host_reduction`, so the proposal's reach depends heavily on its definition. Neither definition captures every commercial operator or establishes Council Tax liability. London therefore has `{python} n_broad_hosts` Professional Landlords on the broad definition and `{python} n_strict_hosts` on the strict one, counted as accounts rather than owners.
+
+## 3. How many properties would the opposition's proposal affect?
+
+The proposal could cover `{python} n_strict_listings` to `{python} n_broad_listings` of London's `{python} n_entire` active entire-home listings, depending on its definition: `{python} pct_strict_listings_1` under the strict definition, which counts only listings above 90 nights, and `{python} pct_broad_listings_1` under the broad one, which counts every listing of a qualifying account (Section 2.2). These are listing records; the number of distinct properties liable for Council Tax is uncertain.
+
+Moving from the strict to the broad definition adds `{python} n_add_listings` listings and `{python} n_add_hosts` accounts. Of these accounts, `{python} n_add_two` (`{python} pct_add_two`) manage exactly two listings, neither above the occupancy threshold. Of all `{python} n_two_all` two-listing accounts, the strict definition covers `{python} n_two_strict` (`{python} pct_two_strict`) and the broad definition all of them. These smaller operators, some perhaps ordinary owners supplementing their income, could face costs even when letting both homes infrequently, though the records cannot establish ownership, income or professional status.
+
+To illustrate the financial impact, we assume an annual surcharge of 50% of each borough's 2026–27 Band D rate [@q3levels]. This gives £`{python} strict_total_m2` million under the strict definition and £`{python} broad_total_m2` million under the broad one, a difference of £`{python} diff_total_m2` million. Two-listing accounts would bear `{python} pct_cost_two` (£`{python} cost_two_m2` million) of this difference, while accounts with ten or more listings, just `{python} pct_add_10` of newly covered accounts, would bear `{python} pct_cost_10` (£`{python} cost_10_m2` million), including extra listings of accounts already covered (@fig-charges).
+
+```{python}
+#| label: fig-charges
+#| fig-cap: "Shares of newly covered accounts and of additional charges by portfolio size, broad versus strict definition. Sources: @insideairbnb; @q3levels."
+# Single-listing accounts are covered by neither definition, so they are omitted
+plot = pd.DataFrame({
+    "Share of additional host accounts": coverage["additional_host_share"] * 100,
+    "Share of additional charges":       cost["additional_share"] * 100,
+}).drop(index="1")
+
+fig, ax = plt.subplots(figsize=(7, 4))
+plot.plot.bar(ax=ax, color=[BLUE, ORANGE], width=0.75)
+ax.set_xlabel("Entire-home listings per host account")
+ax.set_ylabel("Share of additional coverage\nor charges (%)")
+ax.set_ylim(0, 70)
+ax.tick_params(axis="x", rotation=0)
+ax.legend(fontsize=8, frameon=False)
+ax.spines[["top", "right"]].set_visible(False)
+ax.set_axisbelow(True)
+ax.grid(axis="y", alpha=0.2)
+plt.tight_layout()
+plt.show()
+```
+
+These estimates assume each listing is a separately taxable Band D dwelling for a full year. Actual bills depend on tax band, exemptions and any existing second-home premium [@q3base].
+
+Coverage is also sensitive to the threshold: raising it from 60 to 120 nights cuts strict coverage by `{python} pct_thr_cut`, from `{python} n_thr_60` to `{python} n_thr_120` listings. Across four samples with different activity criteria, broad coverage exceeds strict coverage by `{python} gap_min` to `{python} gap_max` percentage points.
+
+If a surcharge is pursued, combining portfolio size with letting intensity would focus it on frequently let properties and limit costs for occasional operators.
+
+## 4. Who would gain and who would pay?
+
+The proposal targets the right hosts, but its tax is a weak tool. Just `{python} n_big` accounts with ten or more homes hold `{python} pct_big` of strict-definition listings, so registration would reach most activity. A higher Council Tax would add little, miss part of the market and fall lightest where short lets cluster.
+
+For the Mayor, registration offers visible action and gives boroughs the data to enforce the 90-night rule [@ferreri2018]. The surcharge, however, duplicates what exists: all `{python} n_premium` London authorities already charge the maximum 100% premium on second homes, including short lets where nobody lives [@premiums; @q3base], and going further would need Parliament. Any threshold is also a trap: the broad two-home test would catch the Mayor's own adviser, while three homes [@cosh2020] would spare the adviser but remove only `{python} n_two_strict_h` of the `{python} n_strict_hosts` strict-definition accounts.
+
+Among residents, long-term renters gain only if homes move to long-term letting, which needs a home that is nobody's main residence, long-term rent above short-let income after the surcharge, and no better option, such as business rates or month-long lets. The surcharge rarely tips that balance: half of Westminster's Band D (`{python} half_bd_wm`) is about `{python} pct_sur_inc` of a strict-definition listing's median estimated income there (`{python} inc_wm`). At most `{python} n_strict_listings` listings could switch, about `{python} per1000_all` per 1,000 dwellings. Enforcement is a stronger lever: Berlin's limits on commercial listings returned homes to the rental market [@duso2024].
+
+Home-sharers are untouched, as neither definition covers room lets or the `{python} n_single` single-home accounts; this also exempts `{python} n_single_90` of them estimated above 90 nights, which only enforcement can reach. Small landlords, by contrast, pay for the broad definition, which adds `{python} n_add_hosts` accounts that let no home above 90 nights, taxing hosts who appear to follow the rule; `{python} pct_added_two` have just two listings.
+
+Neighbours gain only where lets cluster: `{python} per1000_wm` strict-definition listings per 1,000 dwellings in Westminster against `{python} per1000_hv` in Havering. People waiting for social housing gain nothing directly; if the adviser's council home is a secure tenancy, subletting it is already a crime (Prevention of Social Housing Fraud Act 2013).
+
+For the city, a surcharge of half of Band D would raise at most £`{python} strict_total_m1` million a year on the strict definition, or £`{python} broad_total_m1` million on the broad one. Less would be collected, because `{python} pct_br` of strict-definition listings appear to meet the business-rates test [@hmrc2026] and would fall outside Council Tax. That is no lawful escape: London's 90-night exemption covers only homes liable for Council Tax [@permission]. The burden also runs back to front: Band D, from `{python} bd_low` in `{python} bd_low_name` to `{python} bd_high` in `{python} bd_high_name`, is lowest where short lets are densest (Spearman's $\rho$ = `{python} rho_txt`; @fig-bandd).
+
+```{python}
+#| label: fig-bandd
+#| fig-cap: "Band D Council Tax 2026/27 against strict-definition listings per 1,000 dwellings, by borough. Sources: @insideairbnb; Ministry of Housing, Communities and Local Government [-@q3levels; -@dwelling125]."
+fig, ax = plt.subplots(figsize=(6.5, 3.4))
+ax.scatter(boroughs["Band D"], boroughs["strict_per_1000"], s=40, color=BLUE,
+           edgecolor="white", linewidth=1, zorder=3)
+
+# Label the boroughs mentioned in the text
+for name, dy in [("City of London", 0), ("Westminster", -4), ("Kensington and Chelsea", 0),
+                 ("Camden", 0), ("Wandsworth", 2)]:
+    ax.annotate(name, (b.loc[name, "Band D"], b.loc[name, "strict_per_1000"]),
+                xytext=(8, dy), textcoords="offset points", va="center",
+                fontsize=8, color="#333333")
+
+ax.xaxis.set_major_formatter(lambda x, pos: f"£{x:,.0f}")
+ax.set_xlabel("Band D Council Tax, 2026/27", fontsize=9)
+ax.set_ylabel("Strict-definition listings\nper 1,000 dwellings", fontsize=9)
+ax.tick_params(labelsize=8, length=0)
+ax.grid(color="#e6e6e6", linewidth=0.6, zorder=0)
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.spines["bottom"].set_color("#999999")
+ax.set_ylim(bottom=0)
+plt.tight_layout()
+plt.show()
+```
+
+The evidence therefore supports the proposal's aim but not its tool (Section 6).
+
+## 5. Can the story be reframed as a positive one about social mobility or housing opportunity?
+
+The story can be reframed positively, but with important qualifications. The Mayor could shift the focus from who benefits from short-term letting to protecting residents' legitimate economic opportunities while returning homes to Londoners. Registration supports both aims through enforcement, whereas the benefits of the surcharge remain uncertain. This recognises the opposition's concerns without endorsing its whole proposal or defending the adviser's conduct.
+
+### Social mobility: protecting economic opportunities
+
+Occasional home-sharing can provide supplementary income and help residents manage rising living costs. Neither definition covers room lets or single entire-home accounts, so genuine home-sharing can be protected while commercial letting is addressed. As most accounts added by the broad definition run two listings below the 90-night threshold (Section 3), policy should consider both portfolio size and letting intensity.
+
+The argument must weigh residents who earn from short-term letting against those facing barriers to housing. Supplementary income may ease living costs and widen opportunities, but the evidence cannot show whether it reaches disadvantaged residents or supports upward social mobility.
+
+### Housing opportunity: returning homes to Londoners
+
+The `{python} n_strict_listings` strict-definition listings are a starting point for potential conversions to long-term letting, with about `{python} pct_central3_strict` in Westminster, Kensington and Chelsea, and Camden. However, Section 4 suggests the surcharge offers little incentive to switch. Registration could support enforcement of planning rules, though neither measure guarantees more rental supply.
+
+Returning homes also requires more than extra supply: affordability and access to services and opportunities decide whether new rental homes reach those most in need.
+
+## 6. What we recommend
+
+The Mayor should keep the opposition's aim but change its tool, through three linked actions.
+
+First, back registration. The national short-let register due in March 2027 [@clyde2026] would give boroughs the data they lack to identify operators [@ferreri2018], and London should prepare to use it for borough-level monitoring.
+
+Second, fund boroughs to enforce the 90-night rule against commercial operators. Enforcement reaches business-rated lets that a surcharge would miss, and can start in Westminster, Kensington and Chelsea, and Camden, which hold almost half of the `{python} n_strict_listings` strict-definition listings.
+
+Third, protect home-sharing. Room lets and single homes should stay outside any new charge; if a charge is kept, it should use the strict definition, combining portfolio size with letting intensity (Section 3).
+
+Finally, handle the adviser's case separately. It raises concerns about fairness and public trust, best answered by applying existing rules openly rather than weighing it against the benefits for home-sharing and housing. The Mayor can then say the opposition named the right problem but chose the wrong tool.
+
+## 7. Assumptions, data limits and ethics
+
+Our figures rest on one platform at one point in time [@insideairbnb]. Treating listings with no availability and no 2026 review as inactive may exclude some fully booked homes. Estimated occupancy is a modelled 12-month figure, so listings above 90 nights indicate possible, not proven, breaches (Section 2.1), and results depend on the definitions and threshold used (Section 3). Accounts are not people: an account may be an agency, and a home may be listed twice. Band D is a benchmark, as actual bands and existing premiums are unknown.
+
+'Out of control', 'professional landlord' and 'social mobility' are political as well as technical terms, so we state our definitions explicitly. The data are scraped from public listings, so we report only aggregates and identify no host. A register would aid enforcement but hold personal data, requiring limits on access and use. The data miss hosts on other platforms, tenants displaced by short lets and hosts' household incomes, so we cannot show who gains socially. Any charge would fall unevenly, lightest in the low-Band-D boroughs where short lets cluster.
+
+## References
+
+::: {#refs}
+:::
