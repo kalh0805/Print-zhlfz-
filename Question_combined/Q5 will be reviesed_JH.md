@@ -6,15 +6,16 @@
 
 - **Market concentration:** 19.9% of active entire-home host accounts manage 61.7% of active entire-home listings, indicating substantial concentration among multi-listing operators.
 
-- **Distributional implications:** Under the broad definition, 55.4% of newly covered host accounts manage exactly two entire-home listings, while portfolios of ten or more account for 56.4% of additional modelled Council Tax charges.
+- **Distributional implications:** 55.4% of newly covered host accounts manage exactly two entire-home listings and hosts with ten or more listings account for 56.4% of the modeled Council Tax obligations. 
 
-- **Positive reframing:** Genuine home-sharing can provide residents with supplementary income and financial stability. Distinguishing genuine home-sharing from commercial operations could protect residents' economic opportunities while addressing commercial concentration.
+- **Positive reframing:** Genuine Home-sharing can provide residents with supplementary income and financial stability. Distinguishing genuine home-sharing from commercial operations could protect residents' economic opportunities while addressing commercial concentration.
 
-However, portfolio size alone does not establish financial vulnerability. Without information on household income and wealth, additional income cannot be equated with upward social mobility.
+But portfolio holdings are not a good measure of financial vulnerability․ Without other data on household income and wealth‚ it is not possible to use a person's income level as an indicator of social mobility․
 
-### B. Housing Opportunity: Meaningful Residential Access
 
-- **Potential housing supply:** The 8,700 high-use professional listing records represent potential targets for examining residential conversion, rather than a forecast of additional housing supply.
+### B. Housing Opportunity: Residential Access
+
+- **Potential housing supply:** The 8,700 high-use professional listings represent potential targets for examining residential conversion, rather than a forecast of additional housing supply.
 
 - **Regulatory gaps:** Portfolio-based registration would exclude 3,993 single-entire-home host accounts estimated to exceed 90 occupied nights annually.
 
@@ -30,6 +31,7 @@ The positive housing narrative should therefore focus on actual residential conv
 | Enforcement | Address high-use operators excluded from portfolio-based registration through existing planning regulations. |
 | Council Tax | Assess whether additional taxation would provide sufficient incentives for residential conversion. |
 | Public accountability | Apply consistent regulatory criteria to all operators, including the adviser. |
+
 
 ### D. Political Credibility and Public Accountability
 
