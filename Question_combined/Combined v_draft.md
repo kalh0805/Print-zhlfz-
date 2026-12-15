@@ -76,34 +76,50 @@ Figure 2. Band D Council Tax 2026/27 against listings of professional accounts (
 
 ## Q5. Can the story be reframed as a positive one about social mobility or housing opportunity?
 
-The adviser's case is difficult to defend on social mobility grounds, particularly during an election campaign. However, the controversy raises a wider question about who benefits from short-term letting and how London's housing is used.
+**Target:** To assess whether the story surrounding the opposition's proposed professional landlord registration scheme and Council Tax increase can be reframed as an opportunity to improve social mobility and housing opportunities for Londoners, and to propose an appropriate response for the Mayor.
 
-### Social Mobility
+### Overall Assessment
 
-Home-sharing can provide residents with additional income. Yet 19.9% of active entire-home host accounts manage 61.7% of entire-home listings (Q2–Q3).
+The story could be reframed as an opportunity to protect residents' legitimate economic opportunities while expanding meaningful residential access.
+Registration and enforcement provide potential mechanisms for pursuing these objectives, while the housing benefits of additional Council Tax remain uncertain.
+The available evidence supports the rationale for this reframing but does not establish actual improvements in social mobility or housing accessibility.
 
-Under the broad definition, a further 1,989 accounts would come within the scope of the proposal, 55.4% of which manage just two entire-home listings. The proposal would therefore affect operators of different sizes. However, the number of listings tells us little about their financial circumstances or property ownership.
+### A. Social Mobility: Access to Economic Opportunities
 
-Without evidence on household income, wealth or changes in socioeconomic status, Airbnb's contribution to social mobility cannot be established.
+- **Market concentration:** 19.9% of active entire-home host accounts manage 61.7% of active entire-home listings, indicating substantial concentration among multi-listing operators.
 
-### Housing Opportunity
+- **Distributional implications:** 55.4% of newly covered host accounts manage exactly two entire-home listings and hosts with ten or more listings account for 56.4% of the modeled Council Tax obligations. 
 
-Some 8,700 professional listings are estimated to exceed 90 nights, equivalent to 2.26 listings per 1,000 London dwellings. Nearly half (45.8%) are located in Westminster, Kensington and Chelsea, and Camden.
+- **Positive reframing:** Genuine Home-sharing can provide residents with supplementary income and financial stability. Distinguishing genuine home-sharing from commercial operations could protect residents' economic opportunities while addressing commercial concentration.
 
-The potential for additional long-term rental supply is therefore geographically uneven. Even if some properties return to residential use, their affordability to local residents remains unknown.
+But portfolio holdings are not a good measure of financial vulnerability․ Without other data on household income and wealth‚ it is not possible to use a person's income level as an indicator of social mobility․
 
-### Policy Implications
 
-Registration based on the number of listings also has limitations. It would exclude 3,993 entire-home listings managed by hosts operating only one entire-home listing, despite their estimated occupancy exceeding 90 nights.
+### B. Housing Opportunity: Residential Access
 
-These represent 31.5% of all active entire-home listings estimated to exceed the threshold. Professional host registration alone would therefore leave a substantial gap in coverage, making existing planning enforcement equally relevant.
+- **Potential housing supply:** The 8,700 high-use professional listings represent potential targets for examining residential conversion, rather than a forecast of additional housing supply.
 
-### Public Accountability
+- **Regulatory gaps:** Portfolio-based registration would exclude 3,993 single-entire-home host accounts estimated to exceed 90 occupied nights annually.
 
-The adviser's use of council-owned housing should be investigated separately.
+- **Tax effectiveness:** In Westminster, an illustrative additional Council Tax charge of £525 represents approximately 1% of the median estimated annual revenue of a high-use professional listing (£51,709), suggesting limited incentives for residential conversion.
 
-The case offers grounds for examining how legitimate home-sharing can be protected and commercial short-term letting better regulated. However, the available evidence does not justify claims of improved social mobility or additional affordable housing.
+The positive housing narrative should therefore focus on actual residential conversion, affordability and spatial accessibility, rather than regulatory coverage alone.
 
+### C. Implications for the Mayor's Response
+
+| Policy area | Proposed response |
+| --- | --- |
+| Professional landlord registration | Distinguish genuine home-sharing from commercial operations by considering portfolio size and operating intensity. |
+| Enforcement | Address high-use operators excluded from portfolio-based registration through existing planning regulations. |
+| Council Tax | Assess whether additional taxation would provide sufficient incentives for residential conversion. |
+| Public accountability | Apply consistent regulatory criteria to all operators, including the adviser. |
+
+
+### D. Political Credibility and Public Accountability
+
+Changing the professional landlord threshold from two to three entire-home listings could exclude the adviser from the proposed regulatory scope. Any threshold should therefore be supported by transparent, market-wide evidence rather than individual circumstances.
+
+The adviser's existing regulatory breach, as established in the scenario, must be addressed separately. A positive policy narrative should neither justify the breach nor remove individual accountability.
 
 ---
 
