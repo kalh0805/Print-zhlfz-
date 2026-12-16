@@ -54,6 +54,12 @@ jupyter:
 
 We, [Print-zhlfz], pledge our honour that the work presented in this assessment is our own. Where information has been derived from other sources, we confirm that this has been indicated in the work. Where a Large Language Model such as ChatGPT has been used we confirm that we have made its contribution to the final submission clear.
 
+We used ChatGPT and Claude to understand Python functions and troubleshoot errors during data filtering, host-level aggregation and borough-level visualisation. AI also helped us check the consistency of calculations and analytical results.
+
+For the policy briefing, we used AI to identify and summarise relevant sources.
+
+We independently developed the overall policy framework, analytical methods, operational definitions and briefing structure. We reviewed and revised AI-assisted outputs and take full responsibility for the final submission.
+
 Date: 2026/12/15
 
 Student Numbers: 26156430, 26223424, 26195676, 21142900, 26259448
@@ -253,6 +259,13 @@ DATA_DIR = "data"
 os.makedirs(DATA_DIR, exist_ok=True)
 
 RELEASE = "https://github.com/kalh0805/Print-zhlfz-/releases/download/Data_proposal"
+# Citation style
+CSL = "harvard-cite-them-right.csl"
+if not os.path.exists(CSL):
+    import urllib.request
+    urllib.request.urlretrieve(
+        "https://raw.githubusercontent.com/citation-style-language/styles/master/harvard-cite-them-right.csl",
+        CSL)
 
 def cache(fname):
     """Download `fname` from the release into data/ once; return its path."""
@@ -524,6 +537,7 @@ Of these, `{python} n_entire` (`{python} pct_entire`) are entire homes, the type
 ```{python}
 #| label: fig-map
 #| fig-cap: "Active entire-home listings by borough, September 2026. Source: @insideairbnb."
+#| fig-pos: "H"
 london_entire = boroughs_geo.merge(
     df_entire.groupby("neighbourhood_cleansed")["id"].nunique().rename("Active Entire Listings"),
     left_on="name", right_index=True, how="left", validate="one_to_one",
@@ -531,7 +545,7 @@ london_entire = boroughs_geo.merge(
 
 blue_cmap = LinearSegmentedColormap.from_list("custom_blues", plt.cm.Blues(np.linspace(0.2, 1, 256)))
 
-fig, ax = plt.subplots(figsize=(8, 6))
+fig, ax = plt.subplots(figsize=(6.5, 4))
 london_entire.plot(column="Active Entire Listings", cmap=blue_cmap,
                    edgecolor="black", linewidth=0.4, legend=True,
                    legend_kwds={"label": "Number of active entire-home listings", "shrink": 0.7},
